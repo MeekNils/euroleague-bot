@@ -419,12 +419,6 @@
  },
  "news": {
   "seen": [
-   "fb96b69a21",
-   "fee81efeb2",
-   "5e6b67764a",
-   "149fd07782",
-   "aa92af106f",
-   "6028b53d69",
    "68fe9501d1",
    "603411d69d",
    "398fe55824",
@@ -1018,7 +1012,13 @@
    "9b1cdc2561",
    "d4844c07b9",
    "23666f1238",
-   "04364af973"
+   "04364af973",
+   "3d47dd60f5",
+   "1a624a6218",
+   "df6e756e24",
+   "0e0d029cdc",
+   "dc36a36823",
+   "c5bd5b587b"
   ],
   "started": [
    "Sportando",
@@ -1026,10 +1026,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Nikola Milutinov to miss EuroLeague game versus Maccabi in Cyprus",
-    "2026-11-14T16:02+00:00"
-   ],
    [
     "Kenneth Faried adds to Baskonia injury problems",
     "2026-11-14T16:02+00:00"
@@ -1265,6 +1261,10 @@
    [
     "Bassano celebrates NextGen return with win over host Vienna",
     "2026-11-27T18:02+00:00"
+   ],
+   [
+    "Nadir Hifi leaves door open to Paris Basketball exit: “I’m not closed to anything”",
+    "2026-11-29T20:54+00:00"
    ]
   ]
  },
@@ -3271,8 +3271,10 @@
   "E2026_14"
  ],
  "schedule": {
-  "checked": "2026-11-29T12:35:25+00:00",
-  "rounds": [],
+  "checked": "2026-11-29T20:54:08+00:00",
+  "rounds": [
+   15
+  ],
   "season": "E2026"
  }
 }

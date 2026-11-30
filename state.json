@@ -419,22 +419,6 @@
  },
  "news": {
   "seen": [
-   "68fe9501d1",
-   "603411d69d",
-   "398fe55824",
-   "3ad3ece217",
-   "366de50e47",
-   "cba146906b",
-   "1fa3bdd375",
-   "69917adbdc",
-   "12466f9ea0",
-   "d99852c335",
-   "bde6b3197b",
-   "7b7c6c8a92",
-   "6c8c4b403d",
-   "2d24cbdfcc",
-   "235cc4a848",
-   "8e55b1fc8b",
    "39cf8ccaf5",
    "18fb24e522",
    "8fb10aa718",
@@ -1018,7 +1002,23 @@
    "df6e756e24",
    "0e0d029cdc",
    "dc36a36823",
-   "c5bd5b587b"
+   "c5bd5b587b",
+   "3888c79293",
+   "a93b880f30",
+   "b232f64fb8",
+   "9a22ef6f41",
+   "59ee4f31b7",
+   "ed2ff9c57e",
+   "3dc37aeef7",
+   "83145e403d",
+   "093b705652",
+   "49d7ddde7f",
+   "5ae81d2c8e",
+   "192f27cebb",
+   "d1202220a3",
+   "41f8eef942",
+   "3603db7dd1",
+   "5a5d3ef695"
   ],
   "started": [
    "Sportando",
@@ -1026,14 +1026,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Kenneth Faried adds to Baskonia injury problems",
-    "2026-11-14T16:02+00:00"
-   ],
-   [
-    "John Konchar considering leaving Olympiacos",
-    "2026-11-15T00:16+00:00"
-   ],
    [
     "Virtus Bologna, Abass move on hold as club explores Achille Lonati option",
     "2026-11-15T14:22+00:00"
@@ -1265,6 +1257,14 @@
    [
     "Nadir Hifi leaves door open to Paris Basketball exit: “I’m not closed to anything”",
     "2026-11-29T20:54+00:00"
+   ],
+   [
+    "Montero targets March or April return: “I’ll play this season”",
+    "2026-11-30T12:19+00:00"
+   ],
+   [
+    "EuroLeague expands U.S. reach through new Yahoo Sports streaming deal",
+    "2026-11-30T12:19+00:00"
    ]
   ]
  },
@@ -3271,7 +3271,7 @@
   "E2026_14"
  ],
  "schedule": {
-  "checked": "2026-11-29T20:54:08+00:00",
+  "checked": "2026-11-30T12:19:35+00:00",
   "rounds": [
    15
   ],

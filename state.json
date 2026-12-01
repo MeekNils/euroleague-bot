@@ -419,40 +419,6 @@
  },
  "news": {
   "seen": [
-   "39cf8ccaf5",
-   "18fb24e522",
-   "8fb10aa718",
-   "eb0af3e5b5",
-   "0f16922adc",
-   "752fa99d82",
-   "a7f0db182f",
-   "dba7fbaa4a",
-   "d737249974",
-   "a7d66010ab",
-   "0c3fd243ad",
-   "59f195cf86",
-   "3aaeadfe1b",
-   "9d87637d93",
-   "6a226f250e",
-   "77ae611679",
-   "a495244a24",
-   "acf4af68ed",
-   "dc736180b4",
-   "5541072e9b",
-   "474abdbb00",
-   "bc1cf0c322",
-   "4491f7d554",
-   "e76031345c",
-   "957d8cc503",
-   "c831ca01b3",
-   "d02e9e0fb7",
-   "f54418d39b",
-   "7c962d4029",
-   "e2df036250",
-   "37ef666961",
-   "989c164141",
-   "8649119080",
-   "48f870274f",
    "de7d918745",
    "aa36323e2a",
    "52f78b54fb",
@@ -1018,7 +984,41 @@
    "d1202220a3",
    "41f8eef942",
    "3603db7dd1",
-   "5a5d3ef695"
+   "5a5d3ef695",
+   "945e9681d9",
+   "cd7e5ea216",
+   "198adca2df",
+   "5184a0cb78",
+   "413ec18252",
+   "5fece6feea",
+   "4f264dcc88",
+   "ae6cf458ee",
+   "529218af7c",
+   "8394096b2d",
+   "6e3e3cd442",
+   "47ff07c4a0",
+   "ee521af105",
+   "04857dbf98",
+   "e4bf9cbae7",
+   "5f109bb9c3",
+   "bb7ca1a870",
+   "c0d09d0848",
+   "2e217ab014",
+   "ad748484ff",
+   "c3a1b0f56a",
+   "727736493b",
+   "014d224c57",
+   "ef44ded06b",
+   "098fd8026e",
+   "5407c79f78",
+   "77a51265a2",
+   "9ee0780ec0",
+   "949087ad5c",
+   "cb59c32bb1",
+   "478ed349dd",
+   "3596c2d2db",
+   "669441a55e",
+   "b7970740d8"
   ],
   "started": [
    "Sportando",
@@ -1026,14 +1026,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Virtus Bologna, Abass move on hold as club explores Achille Lonati option",
-    "2026-11-15T14:22+00:00"
-   ],
-   [
-    "Dubai, Thomas Walkup returns to action against Spartak Subotica",
-    "2026-11-15T14:22+00:00"
-   ],
    [
     "Kamar Baldwin arrives in Israel: set to make his debut against Olympiacos",
     "2026-11-15T14:22+00:00"
@@ -1265,6 +1257,14 @@
    [
     "EuroLeague expands U.S. reach through new Yahoo Sports streaming deal",
     "2026-11-30T12:19+00:00"
+   ],
+   [
+    "EuroLeague set to expand to 24 teams in 2027-28 as new format is proposed",
+    "2026-12-01T02:41+00:00"
+   ],
+   [
+    "Mark Cuban reportedly exploring investment in Hapoel Tel Aviv",
+    "2026-12-01T02:41+00:00"
    ]
   ]
  },
@@ -3271,7 +3271,7 @@
   "E2026_14"
  ],
  "schedule": {
-  "checked": "2026-11-30T12:19:35+00:00",
+  "checked": "2026-12-01T02:41:09+00:00",
   "rounds": [
    15
   ],

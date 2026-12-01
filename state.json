@@ -419,21 +419,6 @@
  },
  "news": {
   "seen": [
-   "de7d918745",
-   "aa36323e2a",
-   "52f78b54fb",
-   "61563629c3",
-   "bf04f351c9",
-   "0a58c89ba3",
-   "0bf68686c0",
-   "43bf77b468",
-   "f627706e66",
-   "bab300246d",
-   "53409b312f",
-   "312c440f9c",
-   "5bbaa404ca",
-   "25b45849ad",
-   "08473a8b0a",
    "65591a5de3",
    "edaa627f9b",
    "5aac4c1f8a",
@@ -1018,7 +1003,22 @@
    "478ed349dd",
    "3596c2d2db",
    "669441a55e",
-   "b7970740d8"
+   "b7970740d8",
+   "8762506aaf",
+   "a221b0e861",
+   "7ec601ecb5",
+   "5644ef7b81",
+   "c5124ab419",
+   "daad78f184",
+   "1834991f18",
+   "80d49011fd",
+   "079e50f0df",
+   "6e085dfb34",
+   "23e85bc7e6",
+   "522f3ac5fc",
+   "17549744cf",
+   "73b45e4cb1",
+   "94b96f75f3"
   ],
   "started": [
    "Sportando",
@@ -1026,14 +1026,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Kamar Baldwin arrives in Israel: set to make his debut against Olympiacos",
-    "2026-11-15T14:22+00:00"
-   ],
-   [
-    "Real Madrid recalls Eli Ndiaye from his loan at Joventut",
-    "2026-11-15T14:22+00:00"
-   ],
    [
     "Dubai Basketball signs Marcelinho Huertas through the end of the season",
     "2026-11-16T11:08+00:00"
@@ -1265,6 +1257,14 @@
    [
     "Mark Cuban reportedly exploring investment in Hapoel Tel Aviv",
     "2026-12-01T02:41+00:00"
+   ],
+   [
+    "Dubai Basketball reportedly closing in on multi-year deal with Jassel Pérez",
+    "2026-12-01T19:55+00:00"
+   ],
+   [
+    "Baskonia and Faried will move their cut-off date to the end of December",
+    "2026-12-01T19:55+00:00"
    ]
   ]
  },
@@ -3271,7 +3271,7 @@
   "E2026_14"
  ],
  "schedule": {
-  "checked": "2026-12-01T02:41:09+00:00",
+  "checked": "2026-12-01T19:55:29+00:00",
   "rounds": [
    15
   ],

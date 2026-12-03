@@ -88,6 +88,31 @@
    "squad": 1,
    "t": "2026-11-19T19:45+00:00"
   },
+  "E2026_141": {
+   "squad": 1,
+   "t": "2026-12-03T18:45+00:00"
+  },
+  "E2026_143": {
+   "squad": 1,
+   "t": "2026-12-03T19:00+00:00"
+  },
+  "E2026_144": {
+   "final": 1,
+   "start": 1,
+   "t": "2026-12-03T17:45+00:00"
+  },
+  "E2026_145": {
+   "squad": 1,
+   "t": "2026-12-03T19:45+00:00"
+  },
+  "E2026_148": {
+   "squad": 1,
+   "t": "2026-12-03T20:00+00:00"
+  },
+  "E2026_149": {
+   "squad": 1,
+   "t": "2026-12-03T20:00+00:00"
+  },
   "E2026_41": {
    "final": 1,
    "start": 1,
@@ -419,33 +444,6 @@
  },
  "news": {
   "seen": [
-   "850acabc89",
-   "c8e0122e38",
-   "3ac069b7dc",
-   "b98e8c8468",
-   "a47c76ad1f",
-   "609153746a",
-   "82369355a8",
-   "a7ec8765ef",
-   "a16e279f3a",
-   "08c4007b69",
-   "4aeeae7c59",
-   "e423234ae2",
-   "31a56965e7",
-   "afeed91cd1",
-   "7ff221d6b5",
-   "a7eb1f2d53",
-   "6e29a04faf",
-   "835910470c",
-   "ecc9de7cf0",
-   "4b43321b18",
-   "7ed2dda204",
-   "58890c874b",
-   "6334d165fa",
-   "64cdbc92bb",
-   "1fa82ccfa6",
-   "0284d92592",
-   "44e4eb7839",
    "586a8af2c2",
    "7872cc29bf",
    "ede402dbe2",
@@ -1018,7 +1016,34 @@
    "da4081ee1d",
    "f38ec12ebd",
    "e1d0d28a6b",
-   "48fc26c249"
+   "48fc26c249",
+   "8a1d7cd8dd",
+   "49edabbe21",
+   "fb035dea41",
+   "b66ed73abb",
+   "cf53652818",
+   "458b3dfc6e",
+   "7290ad3d95",
+   "a13dfeaaa4",
+   "740934ef01",
+   "b7af8f2460",
+   "39f8fe1e7b",
+   "12992929df",
+   "4011e2d39c",
+   "c494cf95ed",
+   "cbdda6db0b",
+   "a15ae8a390",
+   "10627e3451",
+   "0a50f905e8",
+   "03eb3b26b8",
+   "128cffe310",
+   "2c6e804f29",
+   "d2ff1282a6",
+   "ddc077bb5e",
+   "cf968bedb6",
+   "bafd215c36",
+   "8bcfdb91e5",
+   "28d2822580"
   ],
   "started": [
    "Sportando",
@@ -1026,30 +1051,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Kyle Hines breaks down potential EuroLeague three-team move: “Dorsey can take charge of Olimpia”",
-    "2026-11-16T20:59+00:00"
-   ],
-   [
-    "Silva reportedly set to replace Lauvergne on Partizan’s EuroLeague roster",
-    "2026-11-16T20:59+00:00"
-   ],
-   [
-    "Killian Hayes reportedly has a deal with FC Barcelona",
-    "2026-11-17T03:39+00:00"
-   ],
-   [
-    "Virtus Bologna reached an agreement with Achille Lonati",
-    "2026-11-17T12:28+00:00"
-   ],
-   [
-    "Olympiacos, Tyler Dorsey shares another cryptic social media message; he will miss the Maccabi game",
-    "2026-11-17T21:15+00:00"
-   ],
-   [
-    "Theo Maledon returns but Pedro Martinez cautions: “Without rushing things”",
-    "2026-11-17T21:15+00:00"
-   ],
    [
     "Iffe Lundberg requires knee surgery, out for months",
     "2026-11-18T11:27+00:00"
@@ -1265,6 +1266,30 @@
    [
     "Real Madrid's Theo Maledon, Alberto Abalde questionable for El Clasico",
     "2026-12-02T16:00+00:00"
+   ],
+   [
+    "Dorsey remains out against ASVEL as Bartzokas dismisses reports",
+    "2026-12-03T18:00+00:00"
+   ],
+   [
+    "Olympiacos and Shaquielle McKissic open talks again",
+    "2026-12-03T18:00+00:00"
+   ],
+   [
+    "Bueno says clock runs out, pushes any NBA-Euroleague deal to 2028",
+    "2026-12-03T18:00+00:00"
+   ],
+   [
+    "Itoudis, Micic reportedly clash as Hapoel Tel Aviv practice boils over",
+    "2026-12-03T18:00+00:00"
+   ],
+   [
+    "Killian Hayes set to follow in Dante Exum's Clásico footsteps",
+    "2026-12-03T18:00+00:00"
+   ],
+   [
+    "Valencia big man Nate Reuvers has surgery on broken left foot",
+    "2026-12-03T18:00+00:00"
    ]
   ]
  },
@@ -1427,7 +1452,7 @@
   },
   "euroleague-injury-report-round-15-fantasy": {
    "done": false,
-   "published": "2026-12-02T13:45:48.027Z",
+   "published": "2026-12-03T16:50:04.650Z",
    "round": 15,
    "teams": {
     "ASVEL": {
@@ -1446,7 +1471,7 @@
       "7db3c80b1c",
       "a85f51113e",
       "cf70f9dfbe",
-      "21a131ff03"
+      "d5495da57f"
      ],
      "s": "f3d296dd11"
     },
@@ -1470,11 +1495,11 @@
     },
     "Besiktas": {
      "n": [
-      "a5e90a5f7c",
+      "d80076e36e",
       "1f0ca0eb0a",
       "a113127676"
      ],
-     "s": "de97dcbe57"
+     "s": "97c4f75e2f"
     },
     "Crvena Zvezda": {
      "n": [
@@ -1505,20 +1530,20 @@
     },
     "Fenerbahce": {
      "n": [
-      "d82c846c64",
+      "28a2448683",
       "98ad1a98aa",
       "db00016972"
      ],
-     "s": "d11e034890"
+     "s": "c04f573c1f"
     },
     "Hapoel": {
      "n": [
-      "e3a8ff87b9",
+      "c9309a0eab",
       "fe4577c2a6",
       "e1084def2c",
       "87563d1875"
      ],
-     "s": "20b7790632"
+     "s": "5d85e239b9"
     },
     "Maccabi": {
      "n": [
@@ -1538,18 +1563,18 @@
     },
     "Olympiacos": {
      "n": [
-      "334a1e04f2",
+      "75eb9b0a90",
       "faaf809342",
       "2658dfd417"
      ],
-     "s": "8260f234ba"
+     "s": "8813e2e044"
     },
     "Panathinaikos": {
      "n": [
-      "6c1c74cdfb",
-      "16f42398a5"
+      "bfbeebf288",
+      "6c1c74cdfb"
      ],
-     "s": "1f237666a0"
+     "s": "097f909274"
     },
     "Paris": {
      "n": [
@@ -1598,6 +1623,7 @@
     },
     "Zalgiris": {
      "n": [
+      "33790a4b84",
       "6e41473cec",
       "c663370826"
      ],
@@ -3292,10 +3318,11 @@
   "E2026_11",
   "E2026_12",
   "E2026_13",
-  "E2026_14"
+  "E2026_14",
+  "E2026_15"
  ],
  "schedule": {
-  "checked": "2026-12-02T16:00:35+00:00",
+  "checked": "2026-12-03T18:00:21+00:00",
   "rounds": [
    15
   ],

@@ -105,6 +105,11 @@
    "squad": 1,
    "t": "2026-12-03T19:45+00:00"
   },
+  "E2026_147": {
+   "final": 1,
+   "start": 1,
+   "t": "2026-12-04T18:00+00:00"
+  },
   "E2026_148": {
    "squad": 1,
    "t": "2026-12-03T20:00+00:00"
@@ -112,6 +117,10 @@
   "E2026_149": {
    "squad": 1,
    "t": "2026-12-03T20:00+00:00"
+  },
+  "E2026_150": {
+   "squad": 1,
+   "t": "2026-12-04T19:15+00:00"
   },
   "E2026_41": {
    "final": 1,
@@ -133,11 +142,6 @@
   "E2026_45": {
    "squad": 1,
    "t": "2026-10-13T19:00+00:00"
-  },
-  "E2026_46": {
-   "final": 1,
-   "start": 1,
-   "t": "2026-10-13T17:45+00:00"
   },
   "E2026_47": {
    "squad": 1,
@@ -444,22 +448,6 @@
  },
  "news": {
   "seen": [
-   "8c365ce4dc",
-   "d1b165a762",
-   "ac6102ec8f",
-   "97579ce103",
-   "ec6a392c53",
-   "ba8c4080b9",
-   "bd411fc05f",
-   "4c4be88f2c",
-   "1733a8ecad",
-   "052897de22",
-   "d4517ff37c",
-   "31fb233405",
-   "7524d64396",
-   "5be5292793",
-   "67fa0ec72e",
-   "49807bb772",
    "5ae3a5246d",
    "5447b38c0e",
    "565fb082bc",
@@ -1043,7 +1031,23 @@
    "0283ee8511",
    "1416a65636",
    "bff419de8f",
-   "86fd064272"
+   "86fd064272",
+   "89acf9217c",
+   "7aef562205",
+   "d188b4c3c7",
+   "36ed76dc89",
+   "3747257d04",
+   "51cbad0ffc",
+   "8c4ba2fb77",
+   "0343b76351",
+   "8842b5230b",
+   "434944d09e",
+   "bac7ba9f2f",
+   "23ab7c014f",
+   "1e179d25ed",
+   "18e1d3eaea",
+   "db4c9af0ec",
+   "c0edf40687"
   ],
   "started": [
    "Sportando",
@@ -1051,30 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Barcelona officially signs Killian Hayes through June 2027",
-    "2026-11-18T19:30+00:00"
-   ],
-   [
-    "Fenerbahce: Nicolo Melli and Braxton Key undergo surgery",
-    "2026-11-18T19:30+00:00"
-   ],
-   [
-    "Melli, Key expected to be sidelined for six to eight weeks",
-    "2026-11-18T19:30+00:00"
-   ],
-   [
-    "London Lions target EuroLeague entry in 2030 amid new arena plans",
-    "2026-11-19T09:22+00:00"
-   ],
-   [
-    "Bartzokas rules out Dorsey, expects Milutinov to miss Real Madrid",
-    "2026-11-19T18:25+00:00"
-   ],
-   [
-    "Partizan Belgrade appoint Sani Bećirović as new club director",
-    "2026-11-20T00:50+00:00"
-   ],
    [
     "Dzanan Musa suffered a severe eye injury",
     "2026-11-20T00:50+00:00"
@@ -1290,6 +1270,30 @@
    [
     "Moneke exits the match against Fenerbahce due to injury: “He couldn’t breathe and walk”",
     "2026-12-04T09:35+00:00"
+   ],
+   [
+    "Itoudis prepares Hapoel for Ness Ziona as Scariolo emerges as leading replacement candidate",
+    "2026-12-04T18:21+00:00"
+   ],
+   [
+    "Paris Basketball in talks with Rodrigue Beaubois over two-month deal",
+    "2026-12-04T18:21+00:00"
+   ],
+   [
+    "Crvena Zvezda hit with €6,000 EuroLeague fine following Virtus game",
+    "2026-12-04T18:21+00:00"
+   ],
+   [
+    "Marcus Carr avoids left hand fracture after injury against Partizan",
+    "2026-12-04T18:21+00:00"
+   ],
+   [
+    "MarJon Beauchamp is out indefinitely following successful thumb surgery",
+    "2026-12-04T18:21+00:00"
+   ],
+   [
+    "Latest disciplinary sanctions",
+    "2026-12-04T18:21+00:00"
    ]
   ]
  },
@@ -1452,7 +1456,7 @@
   },
   "euroleague-injury-report-round-15-fantasy": {
    "done": false,
-   "published": "2026-12-03T16:50:04.650Z",
+   "published": "2026-12-04T10:04:23.484Z",
    "round": 15,
    "teams": {
     "ASVEL": {
@@ -3322,7 +3326,7 @@
   "E2026_15"
  ],
  "schedule": {
-  "checked": "2026-12-04T09:35:16+00:00",
+  "checked": "2026-12-04T18:21:41+00:00",
   "rounds": [
    15
   ],

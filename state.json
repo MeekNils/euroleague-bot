@@ -444,34 +444,6 @@
  },
  "news": {
   "seen": [
-   "586a8af2c2",
-   "7872cc29bf",
-   "ede402dbe2",
-   "2771113e7a",
-   "4be74c7d26",
-   "5bcfe98523",
-   "6c440562cf",
-   "68ea9abb0f",
-   "da5b1e72fa",
-   "de7aed561b",
-   "1315e77a6b",
-   "f5967ceca6",
-   "7422394005",
-   "8d0386d3bb",
-   "2ed3aa8cf3",
-   "99857f374a",
-   "08b33c131b",
-   "e0a42c8a75",
-   "fdb7e09429",
-   "434218b8c7",
-   "68f70fba5d",
-   "fbccd393e6",
-   "9d73e5d73f",
-   "ad2279c2e5",
-   "7c92acdf38",
-   "e94c502c31",
-   "ea64dc8c4f",
-   "38bba06f4b",
    "8c365ce4dc",
    "d1b165a762",
    "ac6102ec8f",
@@ -1043,7 +1015,35 @@
    "cf968bedb6",
    "bafd215c36",
    "8bcfdb91e5",
-   "28d2822580"
+   "28d2822580",
+   "44e26926cf",
+   "99bb707eed",
+   "aff8362573",
+   "54312039de",
+   "adb93f8c4f",
+   "fd4a8a9610",
+   "32bc73edeb",
+   "68ddd53c8f",
+   "39c6891cfc",
+   "c818b9bcbd",
+   "441277309d",
+   "5419a96b5e",
+   "36f14ee01e",
+   "fd83356a56",
+   "0f38c821d5",
+   "dea4a67143",
+   "1a5a7cce08",
+   "9b257f5257",
+   "50bc5d3e40",
+   "32aaa1ee3b",
+   "6e6523e2f0",
+   "fe1978f155",
+   "e8f2b70d52",
+   "2ef1bb6fbe",
+   "0283ee8511",
+   "1416a65636",
+   "bff419de8f",
+   "86fd064272"
   ],
   "started": [
    "Sportando",
@@ -1051,14 +1051,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Iffe Lundberg requires knee surgery, out for months",
-    "2026-11-18T11:27+00:00"
-   ],
-   [
-    "Official: Achille Lonati joins Virtus Bologna",
-    "2026-11-18T19:30+00:00"
-   ],
    [
     "Barcelona officially signs Killian Hayes through June 2027",
     "2026-11-18T19:30+00:00"
@@ -1290,6 +1282,14 @@
    [
     "Valencia big man Nate Reuvers has surgery on broken left foot",
     "2026-12-03T18:00+00:00"
+   ],
+   [
+    "Virtus concerned over Marcus Carr’s left-hand injury: “We don’t have good feelings”",
+    "2026-12-04T09:35+00:00"
+   ],
+   [
+    "Moneke exits the match against Fenerbahce due to injury: “He couldn’t breathe and walk”",
+    "2026-12-04T09:35+00:00"
    ]
   ]
  },
@@ -3322,7 +3322,7 @@
   "E2026_15"
  ],
  "schedule": {
-  "checked": "2026-12-03T18:00:21+00:00",
+  "checked": "2026-12-04T09:35:16+00:00",
   "rounds": [
    15
   ],

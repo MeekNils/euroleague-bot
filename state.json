@@ -448,10 +448,6 @@
  },
  "news": {
   "seen": [
-   "e1ada6c391",
-   "c5d16b31a5",
-   "81d2855da2",
-   "61a6741e47",
    "168f3b4c21",
    "bbf83eecdd",
    "8a7cc92465",
@@ -1047,7 +1043,11 @@
    "4c63d61e09",
    "e9e20baefd",
    "4f86e0014a",
-   "f6ac58383a"
+   "f6ac58383a",
+   "5bcb5b7dd1",
+   "c4c583550c",
+   "0646a183ee",
+   "ea608bcdc6"
   ],
   "started": [
    "Sportando",
@@ -1055,10 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Tyson Carter’s comeback reaches new heights in Barcelona",
-    "2026-11-20T22:46+00:00"
-   ],
    [
     "Efes sets season highs to dismiss ASVEL",
     "2026-11-20T22:46+00:00"
@@ -1294,6 +1290,10 @@
    [
     "Metecan Birsen discharged from hospital following terrifying head injury",
     "2026-12-05T17:53+00:00"
+   ],
+   [
+    "Rodrigue Beaubois returns to France, joins Paris Basketball",
+    "2026-12-05T23:39+00:00"
    ]
   ]
  },

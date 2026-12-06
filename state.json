@@ -448,19 +448,6 @@
  },
  "news": {
   "seen": [
-   "168f3b4c21",
-   "bbf83eecdd",
-   "8a7cc92465",
-   "6528930b91",
-   "132efefca5",
-   "d536eb23e4",
-   "3d589368c7",
-   "f31cefc272",
-   "cf878c5bbf",
-   "987857aaa4",
-   "dc47f1b4c8",
-   "4f6dce8f58",
-   "0f6bd34188",
    "ac1ea5d9de",
    "693a5db1da",
    "5ea917e7e3",
@@ -1047,7 +1034,20 @@
    "5bcb5b7dd1",
    "c4c583550c",
    "0646a183ee",
-   "ea608bcdc6"
+   "ea608bcdc6",
+   "d25a404031",
+   "717fe9a966",
+   "94b196db90",
+   "328bd59b37",
+   "512fdf9e65",
+   "10144e9277",
+   "c8cc49934e",
+   "c5f02f60f6",
+   "85cdd547f5",
+   "c47c53e239",
+   "de219c751d",
+   "57b636ad4a",
+   "13962746b1"
   ],
   "started": [
    "Sportando",
@@ -1055,18 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Efes sets season highs to dismiss ASVEL",
-    "2026-11-20T22:46+00:00"
-   ],
-   [
-    "Partizan extend Joan Peñarroya’s contract until 2029",
-    "2026-11-21T11:41+00:00"
-   ],
-   [
-    "Carlik Jones dismisses Olympiacos rumors: «I don’t pay attention to these things»",
-    "2026-11-21T11:41+00:00"
-   ],
    [
     "Partizan backs Joan Penarroya with long-term extension until 2029",
     "2026-11-21T11:41+00:00"
@@ -1294,6 +1282,18 @@
    [
     "Rodrigue Beaubois returns to France, joins Paris Basketball",
     "2026-12-05T23:39+00:00"
+   ],
+   [
+    "Hapoel Tel Aviv, Scariolo emerges as a possible replacement for Itoudis",
+    "2026-12-06T13:43+00:00"
+   ],
+   [
+    "Paris Basketball, Tyson Etienne sidelined with a fracture to his right pinky finger",
+    "2026-12-06T13:43+00:00"
+   ],
+   [
+    "Olympiacos denies talks about negotiations with PAOK for Tyler Dorsey",
+    "2026-12-06T13:43+00:00"
    ]
   ]
  },
@@ -3326,7 +3326,7 @@
   "E2026_15"
  ],
  "schedule": {
-  "checked": "2026-12-06T04:17:59+00:00",
+  "checked": "2026-12-06T13:43:15+00:00",
   "rounds": [],
   "season": "E2026"
  }

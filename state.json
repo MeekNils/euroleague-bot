@@ -448,22 +448,6 @@
  },
  "news": {
   "seen": [
-   "5ea917e7e3",
-   "148d4c251a",
-   "22e5c21077",
-   "1b316536e6",
-   "419e257581",
-   "a1deb79a1c",
-   "220b150041",
-   "834ec6d0ae",
-   "9f5667c017",
-   "49e44de1e6",
-   "0b4511e239",
-   "2e8ca396f1",
-   "d9385783af",
-   "db2429e5b0",
-   "1c594dce6c",
-   "f27f96cd03",
    "57df159c2b",
    "78da64067b",
    "3b7333b819",
@@ -1047,7 +1031,23 @@
    "57b636ad4a",
    "13962746b1",
    "8a185b819b",
-   "c91f03d294"
+   "c91f03d294",
+   "1666091019",
+   "ab8f238fe4",
+   "f10f7592ab",
+   "fc44d70263",
+   "ad526d5da2",
+   "9720a04f8d",
+   "76a9e55e75",
+   "2f81c14aff",
+   "dc426c4442",
+   "d5163185ff",
+   "1384cd5419",
+   "268d5eb3dc",
+   "3ccfda9736",
+   "01200a0423",
+   "6ef856b6bc",
+   "d449dc24ff"
   ],
   "started": [
    "Sportando",
@@ -1055,10 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Partizan backs Joan Penarroya with long-term extension until 2029",
-    "2026-11-21T11:41+00:00"
-   ],
    [
     "Besiktas Reach Agreement with Bosna Sarajevo Standout Reggie Perry",
     "2026-11-21T23:21+00:00"
@@ -1294,6 +1290,10 @@
    [
     "Olympiacos denies talks about negotiations with PAOK for Tyler Dorsey",
     "2026-12-06T13:43+00:00"
+   ],
+   [
+    "D’Angelo Russell leaves China, offered to EuroLeague teams",
+    "2026-12-07T12:13+00:00"
    ]
   ]
  },
@@ -3326,7 +3326,7 @@
   "E2026_15"
  ],
  "schedule": {
-  "checked": "2026-12-06T21:30:54+00:00",
+  "checked": "2026-12-07T12:13:08+00:00",
   "rounds": [
    16
   ],

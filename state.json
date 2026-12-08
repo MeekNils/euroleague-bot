@@ -448,15 +448,6 @@
  },
  "news": {
   "seen": [
-   "ac5dcc56cc",
-   "6c9201bfdb",
-   "c555a48f3d",
-   "647f1f9383",
-   "bb31f239e7",
-   "ed780ae509",
-   "c676546566",
-   "0bf4db50a4",
-   "f5da34691c",
    "4b4d0597c6",
    "2282447a63",
    "e0159962d0",
@@ -1047,7 +1038,16 @@
    "4874c37420",
    "83735ea90f",
    "4c539ae3b4",
-   "74fd7b7c3b"
+   "74fd7b7c3b",
+   "5ee43acdb3",
+   "0a3f8767e1",
+   "c75612fa94",
+   "fd8ec54a4d",
+   "b7473e6274",
+   "5fb9024d67",
+   "dcf8b379a2",
+   "c1ff63278f",
+   "8d1f39630e"
   ],
   "started": [
    "Sportando",
@@ -1055,14 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Josh Nebo out three to four months with knee injury",
-    "2026-11-22T18:39+00:00"
-   ],
-   [
-    "Baskonia reportedly set to sign Zach Perrin",
-    "2026-11-22T23:50+00:00"
-   ],
    [
     "Baskonia sign Zacharie Perrin through 2030",
     "2026-11-23T14:32+00:00"
@@ -1294,6 +1286,14 @@
    [
     "Tadas Sedekerskis and Kenneth Faried return to Baskonia practice",
     "2026-12-08T02:03+00:00"
+   ],
+   [
+    "Hapoel Tel Aviv owner Yannay reportedly regrets stepping back; Dedas considered as interim coach",
+    "2026-12-08T13:05+00:00"
+   ],
+   [
+    "Ergin Ataman reportedly rejected Hapoel approach; Scariolo remains a replacement candidate",
+    "2026-12-08T13:05+00:00"
    ]
   ]
  },
@@ -3326,7 +3326,7 @@
   "E2026_15"
  ],
  "schedule": {
-  "checked": "2026-12-08T02:03:53+00:00",
+  "checked": "2026-12-08T13:05:10+00:00",
   "rounds": [
    16
   ],

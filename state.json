@@ -448,37 +448,6 @@
  },
  "news": {
   "seen": [
-   "57df159c2b",
-   "78da64067b",
-   "3b7333b819",
-   "c19c592681",
-   "aeba1f6ca3",
-   "c97642ac12",
-   "dfa8c21de9",
-   "40ead01a35",
-   "d599ab49eb",
-   "4f02efef43",
-   "e872b0ee7c",
-   "8d369b03ab",
-   "8672407ab2",
-   "041ad3b953",
-   "a18d5ae5fa",
-   "1b184dbb93",
-   "29e629791d",
-   "2b7a308953",
-   "7cda6f059d",
-   "7d6b93e5e0",
-   "7f55b6aaae",
-   "23b76dd736",
-   "231bc1a040",
-   "c1bc76daa1",
-   "db97fd9a88",
-   "6761a8c5b0",
-   "171821c463",
-   "bc4997cc2c",
-   "ad95dc00d6",
-   "4b4f3c7acb",
-   "138b13c3cd",
    "ac5dcc56cc",
    "6c9201bfdb",
    "c555a48f3d",
@@ -1047,7 +1016,38 @@
    "3ccfda9736",
    "01200a0423",
    "6ef856b6bc",
-   "d449dc24ff"
+   "d449dc24ff",
+   "aaa84e3482",
+   "bd1b92ea89",
+   "b17f401260",
+   "da00c59348",
+   "92fbef1aad",
+   "40ac311444",
+   "1bf09cfeb4",
+   "66a5d86171",
+   "1022b7e0a3",
+   "c77858940a",
+   "5fd2ac2457",
+   "51092b2202",
+   "21fd70580c",
+   "05c3c97feb",
+   "e944450287",
+   "6d4e52911e",
+   "2b9142ab08",
+   "ee432969f8",
+   "71e94b0350",
+   "84d4add922",
+   "6149c5bbb4",
+   "b317d4e7e5",
+   "66ba92098e",
+   "7359f16634",
+   "c2475e209f",
+   "ad658e7195",
+   "41d2ba646c",
+   "4874c37420",
+   "83735ea90f",
+   "4c539ae3b4",
+   "74fd7b7c3b"
   ],
   "started": [
    "Sportando",
@@ -1055,10 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Besiktas Reach Agreement with Bosna Sarajevo Standout Reggie Perry",
-    "2026-11-21T23:21+00:00"
-   ],
    [
     "Josh Nebo out three to four months with knee injury",
     "2026-11-22T18:39+00:00"
@@ -1294,6 +1290,10 @@
    [
     "D’Angelo Russell leaves China, offered to EuroLeague teams",
     "2026-12-07T12:13+00:00"
+   ],
+   [
+    "Tadas Sedekerskis and Kenneth Faried return to Baskonia practice",
+    "2026-12-08T02:03+00:00"
    ]
   ]
  },
@@ -3326,7 +3326,7 @@
   "E2026_15"
  ],
  "schedule": {
-  "checked": "2026-12-07T12:13:08+00:00",
+  "checked": "2026-12-08T02:03:53+00:00",
   "rounds": [
    16
   ],

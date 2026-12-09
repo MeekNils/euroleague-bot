@@ -448,15 +448,6 @@
  },
  "news": {
   "seen": [
-   "9e809865ee",
-   "dde2f4fe1b",
-   "38d2c18467",
-   "5d21df8158",
-   "efc0048ef5",
-   "1a2788ed8d",
-   "feed76630d",
-   "243766f557",
-   "671e98262f",
    "bf8d006b7c",
    "08e7f7c801",
    "29e418e38d",
@@ -1047,7 +1038,16 @@
    "68c11e4da3",
    "1dc968e9d2",
    "1434817f17",
-   "30dceeb4e4"
+   "30dceeb4e4",
+   "c8a5500b0c",
+   "f07cf9f8cf",
+   "1137781f86",
+   "1a047be739",
+   "ed76c0d762",
+   "98485f7916",
+   "1e5dc91db4",
+   "0ec7a367ee",
+   "90b4e9f023"
   ],
   "started": [
    "Sportando",
@@ -1055,10 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Olimpia Milano without Peters, Bolmaro questionable against ASVEL",
-    "2026-11-24T01:51+00:00"
-   ],
    [
     "ASVEL and Myles Cale part ways by mutual agreement",
     "2026-11-24T01:51+00:00"
@@ -1294,6 +1290,10 @@
    [
     "Patty Mills stuck in the USA, could miss next EuroLeague game",
     "2026-12-09T00:03+00:00"
+   ],
+   [
+    "Hapoel Tel Aviv pursuing Chris Jones return, accelerating talks for Trieste’s LaJae Jones",
+    "2026-12-09T11:06+00:00"
    ]
   ]
  },
@@ -3326,7 +3326,7 @@
   "E2026_15"
  ],
  "schedule": {
-  "checked": "2026-12-09T00:03:45+00:00",
+  "checked": "2026-12-09T11:06:06+00:00",
   "rounds": [
    16
   ],

@@ -448,18 +448,6 @@
  },
  "news": {
   "seen": [
-   "4b4d0597c6",
-   "2282447a63",
-   "e0159962d0",
-   "6eebb2a5a7",
-   "2c994e9101",
-   "47c51442a9",
-   "6c6cf40c29",
-   "b0689ddee8",
-   "d5f1e59f3c",
-   "3a25aaa111",
-   "fb5c8bb061",
-   "c9ed168323",
    "9e809865ee",
    "dde2f4fe1b",
    "38d2c18467",
@@ -1047,7 +1035,19 @@
    "5fb9024d67",
    "dcf8b379a2",
    "c1ff63278f",
-   "8d1f39630e"
+   "8d1f39630e",
+   "292e76dbbe",
+   "ea669e7649",
+   "051a9a9bae",
+   "4f6d6be8ff",
+   "e806f0b66d",
+   "705d558dc7",
+   "7efdacb3fd",
+   "890ad993a6",
+   "68c11e4da3",
+   "1dc968e9d2",
+   "1434817f17",
+   "30dceeb4e4"
   ],
   "started": [
    "Sportando",
@@ -1055,10 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Baskonia sign Zacharie Perrin through 2030",
-    "2026-11-23T14:32+00:00"
-   ],
    [
     "Olimpia Milano without Peters, Bolmaro questionable against ASVEL",
     "2026-11-24T01:51+00:00"
@@ -1294,6 +1290,10 @@
    [
     "Ergin Ataman reportedly rejected Hapoel approach; Scariolo remains a replacement candidate",
     "2026-12-08T13:05+00:00"
+   ],
+   [
+    "Patty Mills stuck in the USA, could miss next EuroLeague game",
+    "2026-12-09T00:03+00:00"
    ]
   ]
  },
@@ -3326,7 +3326,7 @@
   "E2026_15"
  ],
  "schedule": {
-  "checked": "2026-12-08T13:05:10+00:00",
+  "checked": "2026-12-09T00:03:45+00:00",
   "rounds": [
    16
   ],

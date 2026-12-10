@@ -448,21 +448,6 @@
  },
  "news": {
   "seen": [
-   "3dd081697b",
-   "33a8e75adb",
-   "83ba78b32d",
-   "311d9c32fc",
-   "4147bc0ad9",
-   "712fb23d4f",
-   "9d9a7a385d",
-   "7e943c30b2",
-   "74c46ccedc",
-   "24c5dd5909",
-   "638339c6b4",
-   "4ce4098eb4",
-   "de6a1422cc",
-   "a209411597",
-   "5a2f6e4a38",
    "d57096c8d4",
    "1657c44d09",
    "1193acbb5e",
@@ -1047,7 +1032,22 @@
    "dd4d3accae",
    "b3c712c388",
    "2ece06ae5f",
-   "b9c3ecd3bd"
+   "b9c3ecd3bd",
+   "8c17dc6478",
+   "05f080250d",
+   "0c6553ac8d",
+   "26ce804491",
+   "606438d655",
+   "ebf71f1ea4",
+   "e124145594",
+   "72f9882dcd",
+   "2f7ebc5ae0",
+   "49c13f60c8",
+   "579fd413c6",
+   "8852897d45",
+   "7945a1baf9",
+   "6203d9e4ad",
+   "41dc7f0ed3"
   ],
   "started": [
    "Sportando",
@@ -1055,14 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Bartzokas confirms Nikola Milutinov return, addresses Olympiacos market search",
-    "2026-11-24T11:41+00:00"
-   ],
-   [
-    "Dubai Basketball-Partizan Belgrade, Pascual: “We have to recover our DNA”",
-    "2026-11-24T21:31+00:00"
-   ],
    [
     "Real Madrid’s Facundo Campazzo approaches return from hamstring injury",
     "2026-11-24T21:31+00:00"
@@ -1294,6 +1286,14 @@
    [
     "Zeljko Obradovic renews rivalry with old foe as Greens target Reds' throne",
     "2026-12-10T01:28+00:00"
+   ],
+   [
+    "Hapoel Tel Aviv’s Micic reportedly unlikely to play against ASVEL amid Itoudis tension",
+    "2026-12-10T15:55+00:00"
+   ],
+   [
+    "Barcelona’s Dario Brizuela misses Partizan trip due to injury",
+    "2026-12-10T15:55+00:00"
    ]
   ]
  },
@@ -2546,15 +2546,16 @@
     },
     "Barcelona": {
      "n": [
-      "5a9854aee6",
-      "5a60010951",
-      "110dd6c326",
-      "61690683a7",
+      "da53e2c13b",
+      "7d30b61edc",
+      "cc67a716f8",
+      "57af48c8e5",
+      "5fe797c32a",
       "d2752639dd",
       "a85f51113e",
       "d5495da57f"
      ],
-     "s": "3f23e39746"
+     "s": "252bbf32ec"
     },
     "Baskonia": {
      "n": [
@@ -2576,20 +2577,20 @@
     },
     "Besiktas": {
      "n": [
-      "a114e63fef",
-      "bd82c55bcf",
-      "dfb8f5f7c8",
-      "2205d4a35d",
+      "ae4d5f7d01",
+      "62f2df1838",
+      "18a391c241",
+      "ba83490303",
       "1f0ca0eb0a"
      ],
-     "s": "9cc6ac2363"
+     "s": "ba183efc08"
     },
     "Crvena Zvezda": {
      "n": [
-      "899ab1482f",
-      "f70921ff05",
+      "43fca3a69e",
+      "49e75179de",
+      "9ea4de66a6",
       "2a910ce8dc",
-      "f9833e350e",
       "3c455c50d7",
       "050102c933"
      ],
@@ -2623,12 +2624,13 @@
     },
     "Hapoel": {
      "n": [
-      "c95d9b8a74",
+      "acc4d3f1b6",
+      "ac819058af",
       "fe4577c2a6",
       "e1084def2c",
       "87563d1875"
      ],
-     "s": "e1ea7e41f3"
+     "s": "855fd30f42"
     },
     "Maccabi": {
      "n": [
@@ -2651,21 +2653,21 @@
     },
     "Olympiacos": {
      "n": [
-      "c827470066",
+      "ec2013fcc8",
       "faaf809342",
       "2658dfd417"
      ],
-     "s": "1805c60f0f"
+     "s": "c15b86a5ac"
     },
     "Panathinaikos": {
      "n": [
-      "6b96eb621a",
-      "4610a890b9",
-      "ec942c2845",
-      "455802f2ab",
-      "c79ab74e9f"
+      "9741b21866",
+      "d1af3817fb",
+      "2b55803fc8",
+      "2d723096e1",
+      "a76f97e3a4"
      ],
-     "s": "643bab7fcf"
+     "s": "c08e5b2844"
     },
     "Paris": {
      "n": [
@@ -2679,15 +2681,15 @@
     "Partizan": {
      "n": [
       "089bcc40af",
-      "87810dcecf",
-      "df9c75ceb9",
-      "f950230860",
-      "814a69b1bc",
-      "6c031f736a",
-      "33064d400f",
+      "66cdf4de13",
+      "48d9095568",
+      "5affcac5e6",
+      "f83897f5fe",
+      "bc78d758c1",
+      "e438f65db1",
       "ebbfbe8393"
      ],
-     "s": "ade93f4d0a"
+     "s": "17e38c07ba"
     },
     "Real Madrid": {
      "n": [
@@ -2710,12 +2712,12 @@
     },
     "Virtus": {
      "n": [
-      "1bd293e937",
-      "e3801224dc",
-      "c51268d74c",
+      "82b111e1c4",
+      "c0401ed002",
+      "882aa52c5e",
       "71b0edfc3e"
      ],
-     "s": "7e32996d61"
+     "s": "029f83e6cf"
     },
     "Zalgiris": {
      "n": [
@@ -3376,7 +3378,7 @@
   "E2026_15"
  ],
  "schedule": {
-  "checked": "2026-12-10T01:28:30+00:00",
+  "checked": "2026-12-10T15:55:20+00:00",
   "rounds": [
    16
   ],

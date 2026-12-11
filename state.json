@@ -448,30 +448,6 @@
  },
  "news": {
   "seen": [
-   "d57096c8d4",
-   "1657c44d09",
-   "1193acbb5e",
-   "1b41c95000",
-   "ed2d323664",
-   "e55ab246e3",
-   "ed1a6d4489",
-   "6d0faa2173",
-   "e77d59943c",
-   "96f77fdf98",
-   "21a59f3f60",
-   "d39cfd28d0",
-   "ebe5a1ea81",
-   "aecc4f3edc",
-   "480bf02a58",
-   "4e22baf537",
-   "11da2f1cb5",
-   "1425c1b972",
-   "acff546d58",
-   "5100ce370c",
-   "5a62f58a31",
-   "ea8c15ba09",
-   "361ac2c861",
-   "819e6de759",
    "592c986689",
    "c59db3ae05",
    "998b46a194",
@@ -1047,7 +1023,31 @@
    "8852897d45",
    "7945a1baf9",
    "6203d9e4ad",
-   "41dc7f0ed3"
+   "41dc7f0ed3",
+   "21afc95c0b",
+   "80513c35a6",
+   "9c85953b1b",
+   "9a65c8fc8a",
+   "96e4aaf7da",
+   "bbe2fa017f",
+   "2fd8d85d1a",
+   "78b214732e",
+   "236142d932",
+   "bfeb01c35f",
+   "8d4a2087de",
+   "a7c6ff376d",
+   "edd7e99954",
+   "09b98ee430",
+   "0b8c89022a",
+   "7b6a14897d",
+   "e2129153d2",
+   "3bdf24e11c",
+   "910dcd6956",
+   "f4614ff23d",
+   "df12ed9583",
+   "eb77e3825f",
+   "76b1197523",
+   "1ba6008f68"
   ],
   "started": [
    "Sportando",
@@ -1055,18 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Real Madrid’s Facundo Campazzo approaches return from hamstring injury",
-    "2026-11-24T21:31+00:00"
-   ],
-   [
-    "For Duane Washington Jr., Bayern is a return to where it all began",
-    "2026-11-24T21:31+00:00"
-   ],
-   [
-    "Olimpia Milano officially sign Ze’Rik Onyema through end of season",
-    "2026-11-25T14:51+00:00"
-   ],
    [
     "Baskonia Hold Off Anadolu Efes Comeback to Claim Second EuroLeague Win",
     "2026-11-25T23:23+00:00"
@@ -1294,6 +1282,18 @@
    [
     "Barcelona’s Dario Brizuela misses Partizan trip due to injury",
     "2026-12-10T15:55+00:00"
+   ],
+   [
+    "Scariolo reportedly signs with Hapoel Tel Aviv as Itoudis coaches his final game",
+    "2026-12-11T07:59+00:00"
+   ],
+   [
+    "Virtus Bologna, no official Panathinaikos offer for Aliou Diarra so far",
+    "2026-12-11T07:59+00:00"
+   ],
+   [
+    "Fenerbahce finishes strong to extend derby dominance over Efes",
+    "2026-12-11T07:59+00:00"
    ]
   ]
  },
@@ -3375,10 +3375,11 @@
   "E2026_12",
   "E2026_13",
   "E2026_14",
-  "E2026_15"
+  "E2026_15",
+  "E2026_16"
  ],
  "schedule": {
-  "checked": "2026-12-10T15:55:20+00:00",
+  "checked": "2026-12-11T07:59:14+00:00",
   "rounds": [
    16
   ],

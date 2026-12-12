@@ -448,35 +448,6 @@
  },
  "news": {
   "seen": [
-   "592c986689",
-   "c59db3ae05",
-   "998b46a194",
-   "0dba9c37f5",
-   "6fc0ab58b5",
-   "cda735672e",
-   "4ab9228fc7",
-   "44c13969c4",
-   "9726bf9ca0",
-   "b0b334d7ca",
-   "0e4b6aedae",
-   "7a2cbc65a7",
-   "6856977e02",
-   "a8b41c11b9",
-   "b3670540be",
-   "18e8af7f67",
-   "320cfb14ec",
-   "fb5b67fa91",
-   "84d55bae10",
-   "2111164af0",
-   "a7a5831cd6",
-   "d00536f8d7",
-   "f15dc69954",
-   "375a094f0e",
-   "20ae9c0aa7",
-   "98683aea51",
-   "45b08cb6f0",
-   "a29ffc7ae7",
-   "c17ae34f8e",
    "a14ba9dc1d",
    "c43193b332",
    "5b1683015e",
@@ -1047,7 +1018,36 @@
    "df12ed9583",
    "eb77e3825f",
    "76b1197523",
-   "1ba6008f68"
+   "1ba6008f68",
+   "46a9204842",
+   "469b7f58d6",
+   "af30164d17",
+   "60f7465e12",
+   "98ab15c075",
+   "a4d6888828",
+   "39fbe92aa0",
+   "888d2d887e",
+   "505d1f99a2",
+   "87f70e2f7d",
+   "15ef455189",
+   "819ad38ff7",
+   "99d8133ae9",
+   "5123058bc5",
+   "587c93b3f0",
+   "c5e6807b3d",
+   "35dae43ca7",
+   "06d498a728",
+   "45317e2f39",
+   "d95e929bc4",
+   "90aebdabf3",
+   "3b79aa6368",
+   "e0e238c80f",
+   "5f324c1718",
+   "24a81e5922",
+   "f0ed357cb0",
+   "336d82dfef",
+   "c8dcb3a80d",
+   "09b3e85abe"
   ],
   "started": [
    "Sportando",
@@ -1055,14 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Baskonia Hold Off Anadolu Efes Comeback to Claim Second EuroLeague Win",
-    "2026-11-25T23:23+00:00"
-   ],
-   [
-    "Bad news for Besiktas, Wenyen Gabriel has torn his ACL",
-    "2026-11-25T23:23+00:00"
-   ],
    [
     "Panathinaikos, Real Madrid, Fenerbahce and Valencia reportedly tracking Diarra",
     "2026-11-26T15:28+00:00"
@@ -1294,6 +1286,14 @@
    [
     "Fenerbahce finishes strong to extend derby dominance over Efes",
     "2026-12-11T07:59+00:00"
+   ],
+   [
+    "Sasha Vezenkov ruled out for Olympiacos derby matchup against Panathinaikos",
+    "2026-12-12T01:22+00:00"
+   ],
+   [
+    "Collin Malcolm out 4-6 weeks with hamstring tear",
+    "2026-12-12T01:22+00:00"
    ]
   ]
  },
@@ -2730,155 +2730,204 @@
     }
    }
   },
-  "injury-report-round-7-el2627": {
-   "done": false,
-   "published": "2026-10-20T15:30:03.448Z",
-   "round": 7,
+  "injury-report-round-16-el2627": {
+   "done": true,
+   "published": "2026-12-11T14:21:00.000Z",
+   "round": 16,
    "teams": {
     "ASVEL": {
      "n": [
-      "8046c6a58a",
-      "f203d2ea1a",
-      "1f64533a08",
-      "6575740ee7",
-      "6e720183cd"
+      "3794a5b799",
+      "88d5f0a911",
+      "e52480a352",
+      "d121b00bf1"
      ],
-     "s": "98fa066a17"
+     "s": "6a740ef4ba"
     },
     "Barcelona": {
      "n": [
-      "6f0c354c52",
-      "56c5b581df",
-      "21a131ff03"
+      "da53e2c13b",
+      "7d30b61edc",
+      "cc67a716f8",
+      "57af48c8e5",
+      "5fe797c32a",
+      "d2752639dd",
+      "a85f51113e",
+      "d5495da57f"
      ],
-     "s": "abd74020c1"
+     "s": "252bbf32ec"
     },
     "Baskonia": {
      "n": [
-      "7f048d2b1f"
+      "d7beb03a82",
+      "aeda5b475f",
+      "3e18ff5967",
+      "dffcb1fed5",
+      "1f6ec3c193"
      ],
-     "s": "4f0a527528"
+     "s": "4ea02b34a9"
     },
     "Bayern": {
      "n": [
-      "a153c6bcb6"
+      "25819125ff",
+      "e9d3843b70",
+      "0e56767491"
      ],
-     "s": "076ee09ac6"
+     "s": "3c26ff6171"
     },
     "Besiktas": {
      "n": [
-      "912f2a5de3",
-      "60806e049a"
+      "ae4d5f7d01",
+      "62f2df1838",
+      "18a391c241",
+      "ba83490303",
+      "1f0ca0eb0a"
      ],
-     "s": "bd65fbac8f"
+     "s": "ba183efc08"
     },
     "Crvena Zvezda": {
      "n": [
-      "9b2e058783",
-      "73a081e032",
-      "77894d99f7",
-      "88de326481"
+      "43fca3a69e",
+      "49e75179de",
+      "9ea4de66a6",
+      "2a910ce8dc",
+      "3c455c50d7",
+      "050102c933"
      ],
-     "s": "b4b74c9ab5"
+     "s": "5a1cb7a840"
     },
     "Dubai": {
      "n": [
-      "9ce00bb7e7",
-      "efbee08da3"
+      "929b2df971",
+      "4f938f9f9f",
+      "83e475a7d1",
+      "efcde61a42",
+      "244066a788"
      ],
-     "s": "ef0787b679"
+     "s": "6096b04b9b"
     },
     "Efes": {
      "n": [
-      "3aa0670e0e",
+      "ec4319b09a",
       "4492faa90b",
-      "dad5b88c9e",
-      "d57f251371"
+      "dad5b88c9e"
      ],
-     "s": "9badf297d1"
+     "s": "d1c28b2f9a"
     },
     "Fenerbahce": {
      "n": [
-      "4a48b86ef1"
+      "5fe78c4485",
+      "98ad1a98aa",
+      "db00016972"
      ],
-     "s": "a9abd119e1"
+     "s": "3ba42b03ff"
     },
     "Hapoel": {
      "n": [
-      "ada9502809"
+      "acc4d3f1b6",
+      "ac819058af",
+      "fe4577c2a6",
+      "e1084def2c",
+      "87563d1875"
      ],
-     "s": "397a5963cd"
+     "s": "855fd30f42"
     },
     "Maccabi": {
      "n": [
-      "352236c87b",
-      "0d17f7a331"
+      "1e07ec10c5",
+      "5e24515bfe",
+      "728b63b2be",
+      "f4c4c0dd23"
      ],
-     "s": "5a33b322f3"
+     "s": "48d715ff57"
     },
     "Milan": {
      "n": [
-      "ac3567a3fe"
+      "80ec87b62d",
+      "4ffa6471f3",
+      "679379d1f0",
+      "f936e1ee09",
+      "df68c9e523"
      ],
-     "s": "2b9ec6a4cf"
+     "s": "a0a06b264e"
     },
     "Olympiacos": {
      "n": [
-      "55bfffd93a"
+      "e1b95de095",
+      "ec2013fcc8",
+      "faaf809342",
+      "2658dfd417"
      ],
-     "s": "610576fff6"
+     "s": "8f3050e7d9"
     },
     "Panathinaikos": {
      "n": [
-      "193ccbcce5",
-      "5be6c32fb1",
-      "544d36a583"
+      "9741b21866",
+      "d1af3817fb",
+      "2b55803fc8",
+      "2d723096e1",
+      "a76f97e3a4"
      ],
-     "s": "fa2196c643"
+     "s": "c08e5b2844"
     },
     "Paris": {
      "n": [
-      "e1db75437d",
-      "c39c068e3c",
-      "ba610a05dd"
+      "0ca3dfda1b",
+      "bc2823ba31",
+      "d4c42be7e4",
+      "39f29c9f17"
      ],
-     "s": "cd64dac695"
+     "s": "ae8b98feee"
     },
     "Partizan": {
      "n": [
-      "ca468407e0",
-      "8673291e0c",
-      "91a9d65feb",
-      "a7a0668519"
+      "089bcc40af",
+      "66cdf4de13",
+      "48d9095568",
+      "5affcac5e6",
+      "f83897f5fe",
+      "bc78d758c1",
+      "e438f65db1",
+      "ebbfbe8393"
      ],
-     "s": "75928275f3"
+     "s": "17e38c07ba"
     },
     "Real Madrid": {
      "n": [
+      "62db78943f",
+      "4be86e69c0",
+      "a81cacc892",
       "67a2f118b7",
       "2264b6f139"
      ],
-     "s": "51004b4564"
+     "s": "ee2829e474"
     },
     "Valencia": {
      "n": [
-      "f6511e2cd2"
+      "abc35b2600",
+      "0694339478",
+      "6da9684494",
+      "8babc62d11"
      ],
-     "s": "133eac7e3c"
+     "s": "4628e83d30"
     },
     "Virtus": {
      "n": [
-      "86ab87566b"
+      "82b111e1c4",
+      "c0401ed002",
+      "882aa52c5e",
+      "71b0edfc3e"
      ],
-     "s": "55483749f1"
+     "s": "029f83e6cf"
     },
     "Zalgiris": {
      "n": [
-      "382227d8e5",
-      "073a478b52",
-      "a0a679a7e7"
+      "33790a4b84",
+      "6e41473cec",
+      "08ae5e99d1",
+      "131ea83ebe"
      ],
-     "s": "2f8a001794"
+     "s": "246f272a04"
     }
    }
   },
@@ -3379,9 +3428,10 @@
   "E2026_16"
  ],
  "schedule": {
-  "checked": "2026-12-11T07:59:14+00:00",
+  "checked": "2026-12-12T01:22:16+00:00",
   "rounds": [
-   16
+   16,
+   17
   ],
   "season": "E2026"
  }

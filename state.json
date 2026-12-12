@@ -448,21 +448,6 @@
  },
  "news": {
   "seen": [
-   "a14ba9dc1d",
-   "c43193b332",
-   "5b1683015e",
-   "d3ef5a9075",
-   "f4371b804d",
-   "a3873ffca3",
-   "4c3130d152",
-   "3371e88538",
-   "fbc4c528f6",
-   "bb73928f64",
-   "63be454e55",
-   "d38b555d9a",
-   "973389bbca",
-   "03caa94873",
-   "ef9db03486",
    "6ad728cb25",
    "84dea4b140",
    "69576a1a78",
@@ -1047,7 +1032,22 @@
    "f0ed357cb0",
    "336d82dfef",
    "c8dcb3a80d",
-   "09b3e85abe"
+   "09b3e85abe",
+   "8e1c1449de",
+   "d505ee618d",
+   "96fb0b4ac4",
+   "79dc8d8864",
+   "da67e41bd0",
+   "c3b05f2d2e",
+   "b3bd3d3223",
+   "9567466908",
+   "fc9f06cb1a",
+   "df7afe2905",
+   "fd2a95db10",
+   "c11ffd2085",
+   "5e9de60f71",
+   "34c0229a66",
+   "ef6a64daa1"
   ],
   "started": [
    "Sportando",
@@ -1055,14 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Panathinaikos, Real Madrid, Fenerbahce and Valencia reportedly tracking Diarra",
-    "2026-11-26T15:28+00:00"
-   ],
-   [
-    "Carchia rules out McKissic’s Olympiacos return: “Chances are less than zero”",
-    "2026-11-26T15:28+00:00"
-   ],
    [
     "Fenerbahce open talks for Barcelona target Dain Dainja",
     "2026-11-26T15:28+00:00"
@@ -1294,6 +1286,14 @@
    [
     "Collin Malcolm out 4-6 weeks with hamstring tear",
     "2026-12-12T01:22+00:00"
+   ],
+   [
+    "Zalgiris, Dainius Adomaitis emerges as top choice to replace Masiulis",
+    "2026-12-12T15:43+00:00"
+   ],
+   [
+    "Marko Guduric sidelined for at least three weeks with ankle injury",
+    "2026-12-12T15:43+00:00"
    ]
   ]
  },
@@ -3428,9 +3428,8 @@
   "E2026_16"
  ],
  "schedule": {
-  "checked": "2026-12-12T01:22:16+00:00",
+  "checked": "2026-12-12T15:43:31+00:00",
   "rounds": [
-   16,
    17
   ],
   "season": "E2026"

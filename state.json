@@ -448,22 +448,6 @@
  },
  "news": {
   "seen": [
-   "35d0ef83b3",
-   "e760f6d9bd",
-   "4edad7be67",
-   "98b2ac12aa",
-   "96b05cb572",
-   "7e396cc4c8",
-   "42ffc48aef",
-   "52fa9606f4",
-   "857cad1bbb",
-   "7dcbd6d8e4",
-   "dd23473386",
-   "d70806ac53",
-   "98edd23434",
-   "a2cba15784",
-   "1870b166cb",
-   "96332a9884",
    "f55bb28fcd",
    "a411926be0",
    "880c7a3035",
@@ -1047,7 +1031,23 @@
    "ed29b69814",
    "968e6e1019",
    "f911c188f3",
-   "0d60cbbe26"
+   "0d60cbbe26",
+   "5adb53efb4",
+   "7da43ee495",
+   "a4e7b4bb8f",
+   "849baf7c19",
+   "18b19c3c07",
+   "5ff694fc86",
+   "19cfb19d1b",
+   "3ffe938eed",
+   "37e4910170",
+   "9cdd088a9c",
+   "864881a4d4",
+   "f9bf09aa42",
+   "b546d2efeb",
+   "073450842a",
+   "98255f5e12",
+   "030713fef9"
   ],
   "started": [
    "Sportando",
@@ -1055,34 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Fenerbahce open talks for Barcelona target Dain Dainja",
-    "2026-11-26T15:28+00:00"
-   ],
-   [
-    "Justin Anderson reportedly leaving Dubai for two-year PAOK deal",
-    "2026-11-26T15:28+00:00"
-   ],
-   [
-    "Shaw McKissic will stay at Turk Telekom despite interest from Olympiacos",
-    "2026-11-26T15:28+00:00"
-   ],
-   [
-    "ASVEL extends Juhann Begarin until the end of the season",
-    "2026-11-26T15:28+00:00"
-   ],
-   [
-    "Hapoel Tel Aviv could move EuroLeague home games from Sofia to Monaco",
-    "2026-11-26T23:58+00:00"
-   ],
-   [
-    "Nadir Hifi: “We are on a mission, I have no intention to leave Paris”",
-    "2026-11-26T23:58+00:00"
-   ],
-   [
-    "Greece dealt injury blow as Dinos Mitoglou ruled out against Spain",
-    "2026-11-27T18:02+00:00"
-   ],
    [
     "Bosnia, Dzanan Musa to miss Lithuania game over €18,400 insurance cost",
     "2026-11-27T18:02+00:00"
@@ -1294,6 +1266,34 @@
    [
     "Marko Guduric sidelined for at least three weeks with ankle injury",
     "2026-12-12T15:43+00:00"
+   ],
+   [
+    "Daniel Theis Reportedly set to leave Maccabi Tel Aviv",
+    "2026-12-13T21:25+00:00"
+   ],
+   [
+    "Dainius Adomaitis rejects Zalgiris coaching offer",
+    "2026-12-13T21:25+00:00"
+   ],
+   [
+    "Olimpia Milano: Banchi rules out signing a replacement for injured Guduric",
+    "2026-12-13T21:25+00:00"
+   ],
+   [
+    "Olympiacos resumes McKissic buyout talks, remains interested in Chris Jones",
+    "2026-12-13T21:25+00:00"
+   ],
+   [
+    "Olympiacos optimistic over McKissic return as buy out talks resume",
+    "2026-12-13T21:25+00:00"
+   ],
+   [
+    "Barcelona’s Justin Minaya out for around three weeks with calf injury",
+    "2026-12-13T21:25+00:00"
+   ],
+   [
+    "Banchi sees no immediate need to replace the injured Guduric",
+    "2026-12-13T21:25+00:00"
    ]
   ]
  },
@@ -3428,9 +3428,10 @@
   "E2026_16"
  ],
  "schedule": {
-  "checked": "2026-12-13T06:06:05+00:00",
+  "checked": "2026-12-13T21:25:58+00:00",
   "rounds": [
-   17
+   17,
+   18
   ],
   "season": "E2026"
  }

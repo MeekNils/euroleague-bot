@@ -448,42 +448,6 @@
  },
  "news": {
   "seen": [
-   "0e5d7dbc62",
-   "22e9a166a6",
-   "f7c7851a3a",
-   "a425e0e124",
-   "1338aa37eb",
-   "46a07fd794",
-   "1f726aa21c",
-   "915af5aa74",
-   "283fd0b66b",
-   "53a84af1d9",
-   "7e08ec4d39",
-   "ea4fd3fc75",
-   "7456232e25",
-   "a3f3e46564",
-   "55a3d684fe",
-   "1f1539e4ee",
-   "3508d2de60",
-   "112bbc6c81",
-   "bb7e6a8f2a",
-   "99410d1417",
-   "b7fa4f685b",
-   "d25fbbf637",
-   "346761f281",
-   "27cae544c6",
-   "bd6548da78",
-   "d394e797a3",
-   "c158cad870",
-   "865c2bd1a4",
-   "1c9f7cb129",
-   "f9734dfad3",
-   "2f8c3b9095",
-   "b883006398",
-   "b31abbdfb0",
-   "ad1ab4cfc2",
-   "8f6eb0d5fc",
-   "6460793453",
    "f7878057bc",
    "d0c8c9f691",
    "2714cf8e23",
@@ -1047,7 +1011,43 @@
    "e673a15d50",
    "1ed99c05df",
    "8b510fac20",
-   "58b2a3b978"
+   "58b2a3b978",
+   "e2838641e2",
+   "1f3591ea29",
+   "77ea8e8c4c",
+   "107785f0dc",
+   "8391672a5e",
+   "a4b133027d",
+   "45f8d5a98f",
+   "4928ee2d5e",
+   "be5dcf3e7d",
+   "39279109cb",
+   "746c2ec792",
+   "c58fbeb7d6",
+   "8eae43d55c",
+   "9a9de3b2f3",
+   "05bcfb2126",
+   "4689dca05f",
+   "54ad30946b",
+   "a15a181ca9",
+   "996a12dca4",
+   "fd156cb20f",
+   "e5e9f7f959",
+   "7a8f4e39a6",
+   "dc94c6e176",
+   "8b04a5f68e",
+   "dcd9f2bf00",
+   "ea2e65fb4c",
+   "c80390a41f",
+   "b96db3a8b1",
+   "75b778d8e3",
+   "987642b553",
+   "a9a02c298d",
+   "320edd8a0f",
+   "7c68b1682d",
+   "266b8a7cce",
+   "3e70a1843f",
+   "bf49dcd77f"
   ],
   "started": [
    "Sportando",
@@ -1055,18 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Montero targets March or April return: “I’ll play this season”",
-    "2026-11-30T12:19+00:00"
-   ],
-   [
-    "EuroLeague expands U.S. reach through new Yahoo Sports streaming deal",
-    "2026-11-30T12:19+00:00"
-   ],
-   [
-    "EuroLeague set to expand to 24 teams in 2027-28 as new format is proposed",
-    "2026-12-01T02:41+00:00"
-   ],
    [
     "Mark Cuban reportedly exploring investment in Hapoel Tel Aviv",
     "2026-12-01T02:41+00:00"
@@ -1294,6 +1282,18 @@
    [
     "Dominique Wilkins returns to Athens for Panathinaikos’ 1996 title celebration",
     "2026-12-15T07:03+00:00"
+   ],
+   [
+    "Bayern stun Real Madrid as Campazzo misses at the buzzer",
+    "2026-12-16T02:54+00:00"
+   ],
+   [
+    "Olympiacos finalizing deal for Iraklis wing John Syllas",
+    "2026-12-16T02:54+00:00"
+   ],
+   [
+    "Anadolu Efes vs. Partizan game suspended for half an hour due to technical issues",
+    "2026-12-16T02:54+00:00"
    ]
   ]
  },
@@ -2933,14 +2933,14 @@
   },
   "injury-report-round-17-el2627": {
    "done": false,
-   "published": "2026-12-14T21:41:00.000Z",
+   "published": "2026-12-15T14:03:00.000Z",
    "round": 17,
    "teams": {
     "ASVEL": {
      "n": [
       "c6649feefc",
       "f1757833b1",
-      "d2f50b3afc",
+      "8083e127c9",
       "d121b00bf1"
      ],
      "s": "7ff207de4c"
@@ -2976,20 +2976,21 @@
     },
     "Besiktas": {
      "n": [
-      "7e72cb098d",
-      "d3be05764e",
-      "5b62b2d0e5",
-      "223317d7a2",
-      "2efb9ef6b6",
-      "1f0ca0eb0a"
+      "199406d24e",
+      "3ef8d54c9f",
+      "600473246c",
+      "517f88c17f",
+      "042e41cd02",
+      "13fffaae93"
      ],
-     "s": "3834371098"
+     "s": "a2cf4a9e05"
     },
     "Crvena Zvezda": {
      "n": [
-      "e28f037012",
-      "45ccc4704f",
-      "7c2c73bd2a",
+      "4fd43caea3",
+      "17dcbdc958",
+      "4296a94ec4",
+      "7e95eb2a11",
       "3c455c50d7",
       "050102c933"
      ],
@@ -3031,18 +3032,19 @@
     },
     "Hapoel": {
      "n": [
-      "acc4d3f1b6",
-      "0a88486d9f",
-      "b7fcdb7255",
-      "2934863e14",
-      "2392dba468",
-      "051cf98cae",
-      "8ec951bc52",
-      "31048523bd",
-      "fe4577c2a6",
+      "c889e1fca4",
+      "9093e2397c",
+      "3590b17c9e",
+      "ed610d34df",
+      "6c8d846277",
+      "87b5140456",
+      "5636f449a3",
+      "1851a12433",
+      "4742dadb7b",
+      "d412158bd7",
       "87563d1875"
      ],
-     "s": "fded9294fb"
+     "s": "57e89c1a83"
     },
     "Maccabi": {
      "n": [
@@ -3056,23 +3058,23 @@
     "Milan": {
      "n": [
       "c77216a87b",
-      "434bcc46f1",
+      "166d301eef",
+      "f25508751e",
       "c7c9d5a37b",
-      "f936e1ee09",
-      "c1651cd417"
+      "f936e1ee09"
      ],
-     "s": "45a9aad171"
+     "s": "f201e31442"
     },
     "Olympiacos": {
      "n": [
-      "cf3d11a5af",
+      "25ddcf0582",
       "b54bc87421",
       "4827c9c84e",
       "833c2bc010",
       "faaf809342",
       "2658dfd417"
      ],
-     "s": "829d1c2434"
+     "s": "920d8957db"
     },
     "Panathinaikos": {
      "n": [
@@ -3493,10 +3495,11 @@
   "E2026_13",
   "E2026_14",
   "E2026_15",
-  "E2026_16"
+  "E2026_16",
+  "E2026_17"
  ],
  "schedule": {
-  "checked": "2026-12-15T07:03:45+00:00",
+  "checked": "2026-12-16T02:54:00+00:00",
   "rounds": [
    17,
    18

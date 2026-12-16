@@ -448,20 +448,6 @@
  },
  "news": {
   "seen": [
-   "89a29fc7fc",
-   "7dc6f384e4",
-   "5b09a6cd31",
-   "95c396d4dd",
-   "4b468ff25e",
-   "2ded130e10",
-   "b2ea33bb1a",
-   "8242d8c594",
-   "9f03e831fa",
-   "8f6858199b",
-   "d94f5d0beb",
-   "d24ebbca9e",
-   "ad2034ead3",
-   "6ed2450111",
    "28d16c7a94",
    "584b6d9869",
    "52bb594af6",
@@ -1047,7 +1033,21 @@
    "bd379f55ec",
    "d7797f6f01",
    "49f8b6d740",
-   "471f9ba000"
+   "471f9ba000",
+   "f4f9df5a53",
+   "62f26fa515",
+   "8d92a81355",
+   "d10b96d5d3",
+   "9cae7c16da",
+   "3ed8a6b574",
+   "777bde8490",
+   "5ee54de428",
+   "840a3b153b",
+   "287df75810",
+   "5e45bbc149",
+   "ba04905945",
+   "f6ea268f17",
+   "01e1495970"
   ],
   "started": [
    "Sportando",
@@ -1055,14 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Mark Cuban reportedly exploring investment in Hapoel Tel Aviv",
-    "2026-12-01T02:41+00:00"
-   ],
-   [
-    "Dubai Basketball reportedly closing in on multi-year deal with Jassel Pérez",
-    "2026-12-01T19:55+00:00"
-   ],
    [
     "Baskonia and Faried will move their cut-off date to the end of December",
     "2026-12-01T19:55+00:00"
@@ -1294,6 +1286,14 @@
    [
     "Anadolu Efes vs. Partizan game suspended for half an hour due to technical issues",
     "2026-12-16T02:54+00:00"
+   ],
+   [
+    "Barcelona’s Punter out against Baskonia, Sekulic targets possible Friday return",
+    "2026-12-16T21:58+00:00"
+   ],
+   [
+    "Olimpia Milano refuse to slow down: withstand Besiktas comeback for sixth straight EuroLeague win",
+    "2026-12-16T21:58+00:00"
    ]
   ]
  },
@@ -2932,7 +2932,7 @@
    }
   },
   "injury-report-round-17-el2627": {
-   "done": false,
+   "done": true,
    "published": "2026-12-16T08:17:00.000Z",
    "round": 17,
    "teams": {
@@ -3499,7 +3499,7 @@
   "E2026_17"
  ],
  "schedule": {
-  "checked": "2026-12-16T13:52:44+00:00",
+  "checked": "2026-12-16T21:58:13+00:00",
   "rounds": [
    17,
    18

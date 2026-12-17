@@ -448,29 +448,6 @@
  },
  "news": {
   "seen": [
-   "72ce24f60a",
-   "6d7144f7a2",
-   "7ff2e18ebe",
-   "5c9a1720e5",
-   "b334f3387c",
-   "6bb7bb5065",
-   "db22fd7310",
-   "87f5e04632",
-   "cf7853d60f",
-   "2f5a5d0cf1",
-   "f275fd06c6",
-   "1fe710d1e8",
-   "be87b072a5",
-   "34efd5be13",
-   "26808de767",
-   "72edac2197",
-   "c0212e83d2",
-   "c92b83b8f9",
-   "0059a64f61",
-   "651ad3a8ec",
-   "ed7507af8f",
-   "ea51698d34",
-   "c1257c9972",
    "500627fd39",
    "37b8099a76",
    "8cb784d258",
@@ -1047,7 +1024,30 @@
    "8f18a175a8",
    "f10709904f",
    "94c5305fe7",
-   "6e1fa8317a"
+   "6e1fa8317a",
+   "0131104f97",
+   "5aacd5269e",
+   "9156e718ef",
+   "fd92ff86f7",
+   "73bcc787eb",
+   "50eba2c5b1",
+   "d7c664a4f9",
+   "79000c8d10",
+   "d93f7bd723",
+   "22c3afa2cb",
+   "7668a63363",
+   "479f6943b0",
+   "371a8255c0",
+   "a9de89df31",
+   "36342ef031",
+   "b9947c5254",
+   "45f61b20d2",
+   "e4c14413be",
+   "167b58b780",
+   "44a04d69be",
+   "d00e4f998e",
+   "8c6df23c99",
+   "925eb3a3c8"
   ],
   "started": [
    "Sportando",
@@ -1055,18 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Baskonia and Faried will move their cut-off date to the end of December",
-    "2026-12-01T19:55+00:00"
-   ],
-   [
-    "Crvena Zvezda’s Nikola Djurisic out for a month with quadriceps injury",
-    "2026-12-02T16:00+00:00"
-   ],
-   [
-    "Campazzo returns and Hayes debuts, but Maledon, Abalde miss EuroLeague Clasico",
-    "2026-12-02T16:00+00:00"
-   ],
    [
     "Real Madrid's Theo Maledon, Alberto Abalde questionable for El Clasico",
     "2026-12-02T16:00+00:00"
@@ -1294,6 +1282,18 @@
    [
     "Olimpia Milano refuse to slow down: withstand Besiktas comeback for sixth straight EuroLeague win",
     "2026-12-16T21:58+00:00"
+   ],
+   [
+    "Real Madrid’s Tim Luwawu-Cabarrot diagnosed with right ankle sprain",
+    "2026-12-17T15:16+00:00"
+   ],
+   [
+    "EuroLeague fines Olympiacos, Panathinaikos, Partizan and Pedro Martinez",
+    "2026-12-17T15:16+00:00"
+   ],
+   [
+    "David Kahn on keeping Nadir Hifi forever: “When he is no longer under contract, we hope to sign him to a new one”",
+    "2026-12-17T15:16+00:00"
    ]
   ]
  },
@@ -3153,170 +3153,202 @@
     }
    }
   },
-  "injury-report-round-8-fantasy": {
-   "done": true,
-   "published": "2026-10-28T09:55:56.566Z",
-   "round": 8,
+  "injury-report-round-18-el2627": {
+   "done": false,
+   "published": "2026-12-17T12:00:00.000Z",
+   "round": 18,
    "teams": {
     "ASVEL": {
      "n": [
-      "4856fbfd5e",
-      "053ad4faf3",
-      "1f64533a08",
-      "1a04df7c89",
-      "6e720183cd"
+      "e6989c42a1",
+      "093e3cf534",
+      "b7045124f3",
+      "a3d556ee71",
+      "d121b00bf1"
      ],
-     "s": "3ef1cf1652"
+     "s": "7bf124ddf4"
     },
     "Barcelona": {
      "n": [
-      "54db0abc36",
-      "31d291d45e",
-      "21a131ff03"
+      "941817fae6",
+      "a98960cc8c",
+      "d2752639dd",
+      "a85f51113e",
+      "d5495da57f"
      ],
-     "s": "cef80fcfda"
+     "s": "44fe3abf13"
     },
     "Baskonia": {
      "n": [
-      "52b3fda015",
-      "14e23aca26",
-      "7f048d2b1f"
+      "dc576c945d",
+      "98d3c20466",
+      "f0bc52de90",
+      "b1373cddcd",
+      "cc200345d3"
      ],
-     "s": "55f6ffca2a"
+     "s": "a9072b56b6"
     },
     "Bayern": {
      "n": [
-      "700513ae78",
-      "c14a37aedb",
-      "0eee54830e"
+      "9dc3cf1c3e",
+      "64792119b1",
+      "0ba71610ec"
      ],
-     "s": "338ecea055"
+     "s": "59f4fbbcb2"
     },
     "Besiktas": {
      "n": [
-      "eb70ca6483",
-      "1c88b7fe35"
+      "e0a0d79396",
+      "e009a09580",
+      "03d2e19830",
+      "c7abf9f1f9",
+      "13fffaae93"
      ],
-     "s": "88dd1a1ef5"
+     "s": "968e5cb7c5"
     },
     "Crvena Zvezda": {
      "n": [
-      "ba59706817",
-      "61e4f0fbbb",
-      "93c41b8cef"
+      "0ddf4632aa",
+      "17dcbdc958",
+      "7ef4fa5640",
+      "3c455c50d7",
+      "050102c933"
      ],
-     "s": "dff9645166"
+     "s": "1b319030c8"
     },
     "Dubai": {
      "n": [
-      "1d5329c2ac",
-      "efbee08da3"
+      "4d67d06c23",
+      "0dccff5617",
+      "fe515a1888",
+      "b251114b41"
      ],
-     "s": "074e1bd26f"
+     "s": "5df6ea1db2"
     },
     "Efes": {
      "n": [
-      "bacbfb28e8",
+      "febec3b679",
+      "a035a2902e",
       "4492faa90b",
-      "dad5b88c9e",
-      "d57f251371"
+      "5bb0f4b37b"
      ],
-     "s": "265363a927"
+     "s": "86b3ada538"
     },
     "Fenerbahce": {
      "n": [
-      "8954c91a78"
+      "20c9e7acf9",
+      "e4596f0608",
+      "98ad1a98aa",
+      "db00016972"
      ],
-     "s": "49723a7157"
+     "s": "73af8bbb5e"
     },
     "Hapoel": {
      "n": [
-      "c918f31fea"
+      "841b68c7a7",
+      "4dee571a22",
+      "d29c324d95",
+      "fc5298fafd",
+      "87563d1875"
      ],
-     "s": "ae37671f21"
+     "s": "9fc37b9d3f"
     },
     "Maccabi": {
      "n": [
-      "0d17f7a331"
+      "adf16565e4",
+      "1cb176340d",
+      "f4c4c0dd23"
      ],
-     "s": "98dd6e2b8b"
+     "s": "027ec857de"
     },
     "Milan": {
      "n": [
-      "b11960d426",
-      "2b65ee561b",
-      "6dcca236df"
+      "ff41faf71f",
+      "c77216a87b",
+      "2498f4adce",
+      "f936e1ee09"
      ],
-     "s": "e26ca7be4e"
+     "s": "e4ba5b500a"
     },
     "Olympiacos": {
      "n": [
-      "146dae5b0b",
-      "687eed2a0a",
-      "dde309f212",
-      "c52f922405"
+      "2a1f455924",
+      "772c5b6f26",
+      "12673ab0a2",
+      "3c81ee8cad",
+      "faaf809342",
+      "2658dfd417"
      ],
-     "s": "43e37ee3a0"
+     "s": "89d53ff90c"
     },
     "Panathinaikos": {
      "n": [
-      "f7def18d93",
-      "ef206c8edd",
-      "a25c5a7ab0",
-      "89547abf56",
-      "501c856601"
+      "e3131dc2f3",
+      "a76f97e3a4",
+      "c85312c51e",
+      "6285baf0e1"
      ],
-     "s": "64fc0fd3e6"
+     "s": "9b91623ff1"
     },
     "Paris": {
      "n": [
-      "38efa4bf2d",
-      "acd2f237b3",
-      "bfb2c8f604"
+      "ca1eb299b5",
+      "b5fc455b6d",
+      "13fb189367",
+      "96c87cd359",
+      "39f29c9f17"
      ],
-     "s": "1470811aab"
+     "s": "5e5e46bbec"
     },
     "Partizan": {
      "n": [
-      "a4bbeea4cf",
-      "e579b264e1",
-      "3e85cb5563",
-      "ca468407e0",
-      "0d865f2153",
-      "a7a0668519",
-      "46fdf700f6"
+      "08ba2fd98d",
+      "35ee771b71",
+      "1666f6242f",
+      "f166b6803c",
+      "51166e16ff",
+      "7e59133ea7"
      ],
-     "s": "c7f46d83fb"
+     "s": "0f479978a9"
     },
     "Real Madrid": {
      "n": [
+      "5c429f5db0",
+      "bd98c64c0d",
+      "19ae07ea81",
+      "edb49452cb",
+      "97ebecb679",
+      "6476186850",
+      "4a79c62c02",
       "67a2f118b7",
-      "7035268184",
-      "af54b238d8",
-      "1199d048b6",
       "2264b6f139"
      ],
-     "s": "469039b18d"
+     "s": "10bf9944a7"
     },
     "Valencia": {
      "n": [
-      "70c66586b3"
+      "887b81bd2b",
+      "1a5d9849e2",
+      "41ece17eaf",
+      "6da9684494"
      ],
-     "s": "dd880b039f"
+     "s": "4b86da6f07"
     },
     "Virtus": {
      "n": [
-      "cc24457c9c"
+      "3700089ad2",
+      "71b0edfc3e"
      ],
-     "s": "060258f945"
+     "s": "aeda25d259"
     },
     "Zalgiris": {
      "n": [
-      "2f8d1d5e5a",
-      "070d4e3f0d",
-      "a3d67f7181"
+      "36bea398b8",
+      "b1b58bb462",
+      "f385a14fc3",
+      "09ba0f1b07"
      ],
-     "s": "4b1c874cbd"
+     "s": "d9d8cfaa7d"
     }
    }
   },
@@ -3499,7 +3531,7 @@
   "E2026_17"
  ],
  "schedule": {
-  "checked": "2026-12-17T08:24:05+00:00",
+  "checked": "2026-12-17T15:16:10+00:00",
   "rounds": [
    18
   ],

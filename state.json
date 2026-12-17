@@ -448,16 +448,6 @@
  },
  "news": {
   "seen": [
-   "2cbf78c156",
-   "3cad780a6a",
-   "9028612cb2",
-   "3aaee40a0f",
-   "2d91f26200",
-   "19d9e733f2",
-   "60b810e4bd",
-   "4f92e5d09c",
-   "ecca2f4ad6",
-   "d28098bcd0",
    "affd7b8158",
    "08b359a6e8",
    "6c52cb1ed2",
@@ -1047,7 +1037,17 @@
    "b4aa13d906",
    "f760473c3d",
    "25e34bcbfd",
-   "40b55c6d14"
+   "40b55c6d14",
+   "64fffd14dc",
+   "28cc8c8ee0",
+   "191b65a17f",
+   "8f4bf26f66",
+   "a890554402",
+   "c8b063083a",
+   "5c83815adc",
+   "2e4ab1afb5",
+   "ce823a93d5",
+   "25b4955346"
   ],
   "started": [
    "Sportando",
@@ -1055,14 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Olympiacos and Shaquielle McKissic open talks again",
-    "2026-12-03T18:00+00:00"
-   ],
-   [
-    "Bueno says clock runs out, pushes any NBA-Euroleague deal to 2028",
-    "2026-12-03T18:00+00:00"
-   ],
    [
     "Itoudis, Micic reportedly clash as Hapoel Tel Aviv practice boils over",
     "2026-12-03T18:00+00:00"
@@ -1294,6 +1286,14 @@
    [
     "ASVEL loses Dossou-Yovo for a month with calf injury",
     "2026-12-17T19:48+00:00"
+   ],
+   [
+    "Panathinaikos without Hayes-Davis against Bayern, Francisco questionable",
+    "2026-12-17T23:09+00:00"
+   ],
+   [
+    "Dubai downs ASVEL as Petrusev powers road recovery",
+    "2026-12-17T23:09+00:00"
    ]
   ]
  },
@@ -3238,12 +3238,13 @@
     },
     "Fenerbahce": {
      "n": [
+      "b7f0a9eea3",
       "20c9e7acf9",
       "e4596f0608",
       "98ad1a98aa",
       "db00016972"
      ],
-     "s": "73af8bbb5e"
+     "s": "917443af08"
     },
     "Hapoel": {
      "n": [
@@ -3534,7 +3535,7 @@
   "E2026_18"
  ],
  "schedule": {
-  "checked": "2026-12-17T15:16:10+00:00",
+  "checked": "2026-12-17T23:09:34+00:00",
   "rounds": [
    18
   ],

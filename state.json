@@ -122,10 +122,10 @@
    "squad": 1,
    "t": "2026-12-04T19:15+00:00"
   },
-  "E2026_41": {
+  "E2026_174": {
    "final": 1,
    "start": 1,
-   "t": "2026-10-13T18:00+00:00"
+   "t": "2026-12-17T19:45+00:00"
   },
   "E2026_42": {
    "squad": 1,
@@ -448,15 +448,6 @@
  },
  "news": {
   "seen": [
-   "500627fd39",
-   "37b8099a76",
-   "8cb784d258",
-   "6744288ec7",
-   "eb4bdbd63a",
-   "b62ef37f29",
-   "634e00d02f",
-   "9a095f6f08",
-   "d751c9308a",
    "2cbf78c156",
    "3cad780a6a",
    "9028612cb2",
@@ -1047,7 +1038,16 @@
    "44a04d69be",
    "d00e4f998e",
    "8c6df23c99",
-   "925eb3a3c8"
+   "925eb3a3c8",
+   "60317f96aa",
+   "e17d33b836",
+   "c6fd6ec29d",
+   "8035a3711e",
+   "07a4039019",
+   "b4aa13d906",
+   "f760473c3d",
+   "25e34bcbfd",
+   "40b55c6d14"
   ],
   "started": [
    "Sportando",
@@ -1055,14 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Real Madrid's Theo Maledon, Alberto Abalde questionable for El Clasico",
-    "2026-12-02T16:00+00:00"
-   ],
-   [
-    "Dorsey remains out against ASVEL as Bartzokas dismisses reports",
-    "2026-12-03T18:00+00:00"
-   ],
    [
     "Olympiacos and Shaquielle McKissic open talks again",
     "2026-12-03T18:00+00:00"
@@ -1294,6 +1286,14 @@
    [
     "David Kahn on keeping Nadir Hifi forever: “When he is no longer under contract, we hope to sign him to a new one”",
     "2026-12-17T15:16+00:00"
+   ],
+   [
+    "ASVEL-Dubai at 20:00, Pascual calls for return to team’s identity",
+    "2026-12-17T19:48+00:00"
+   ],
+   [
+    "ASVEL loses Dossou-Yovo for a month with calf injury",
+    "2026-12-17T19:48+00:00"
    ]
   ]
  },
@@ -3160,6 +3160,7 @@
    "teams": {
     "ASVEL": {
      "n": [
+      "0db8dd4bac",
       "e6989c42a1",
       "093e3cf534",
       "b7045124f3",
@@ -3170,13 +3171,14 @@
     },
     "Barcelona": {
      "n": [
+      "7d1c713814",
       "941817fae6",
       "a98960cc8c",
       "d2752639dd",
       "a85f51113e",
       "d5495da57f"
      ],
-     "s": "44fe3abf13"
+     "s": "88fb957483"
     },
     "Baskonia": {
      "n": [
@@ -3198,13 +3200,13 @@
     },
     "Besiktas": {
      "n": [
-      "e0a0d79396",
-      "e009a09580",
-      "03d2e19830",
-      "c7abf9f1f9",
+      "29b34308c5",
+      "b081d6ec6d",
+      "6610d1d26a",
+      "bee48261ab",
       "13fffaae93"
      ],
-     "s": "968e5cb7c5"
+     "s": "3f7182d2a7"
     },
     "Crvena Zvezda": {
      "n": [
@@ -3288,7 +3290,7 @@
       "c85312c51e",
       "6285baf0e1"
      ],
-     "s": "9b91623ff1"
+     "s": "8ca3247d5f"
     },
     "Paris": {
      "n": [
@@ -3528,7 +3530,8 @@
   "E2026_14",
   "E2026_15",
   "E2026_16",
-  "E2026_17"
+  "E2026_17",
+  "E2026_18"
  ],
  "schedule": {
   "checked": "2026-12-17T15:16:10+00:00",

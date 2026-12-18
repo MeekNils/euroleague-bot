@@ -451,24 +451,6 @@
  },
  "news": {
   "seen": [
-   "3d47dd60f5",
-   "1a624a6218",
-   "df6e756e24",
-   "0e0d029cdc",
-   "dc36a36823",
-   "c5bd5b587b",
-   "3888c79293",
-   "a93b880f30",
-   "b232f64fb8",
-   "9a22ef6f41",
-   "59ee4f31b7",
-   "ed2ff9c57e",
-   "3dc37aeef7",
-   "83145e403d",
-   "093b705652",
-   "49d7ddde7f",
-   "5ae81d2c8e",
-   "192f27cebb",
    "d1202220a3",
    "41f8eef942",
    "3603db7dd1",
@@ -1050,7 +1032,25 @@
    "78e7c22f57",
    "26953fa466",
    "a42f27f61c",
-   "42b213ec8e"
+   "42b213ec8e",
+   "53835beb83",
+   "96a533bdfd",
+   "2c5726fd96",
+   "34de4ffe6f",
+   "bc88102fc8",
+   "eec5f86ac4",
+   "287b3414da",
+   "83b7e957a1",
+   "e575b83ba3",
+   "0e64ee434d",
+   "c019c40690",
+   "d7cc392a05",
+   "1f3abb02a8",
+   "b3e6c99045",
+   "fb3e8bf574",
+   "8a511367c3",
+   "945c2c6bea",
+   "b530852f33"
   ],
   "started": [
    "Sportando",
@@ -1058,18 +1058,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Marcus Carr avoids left hand fracture after injury against Partizan",
-    "2026-12-04T18:21+00:00"
-   ],
-   [
-    "MarJon Beauchamp is out indefinitely following successful thumb surgery",
-    "2026-12-04T18:21+00:00"
-   ],
-   [
-    "Latest disciplinary sanctions",
-    "2026-12-04T18:21+00:00"
-   ],
    [
     "Luca Vildoza to undergo surgery after suffering hand fracture",
     "2026-12-05T01:06+00:00"
@@ -1297,6 +1285,18 @@
    [
     "Baskonia loses in-form Zach Perrin to hamstring injury",
     "2026-12-18T19:51+00:00"
+   ],
+   [
+    "Olimpia hold off Efes comeback to claim seventh straight EuroLeague win",
+    "2026-12-18T23:11+00:00"
+   ],
+   [
+    "Tyler Dorsey suspended again indefinitely and summoned to disciplinary proceedings",
+    "2026-12-18T23:11+00:00"
+   ],
+   [
+    "Sasha Vezenkov joins 4,000-point club as Olympiacos tames Partizan",
+    "2026-12-18T23:11+00:00"
    ]
   ]
  },
@@ -3538,9 +3538,10 @@
   "E2026_18"
  ],
  "schedule": {
-  "checked": "2026-12-18T15:15:20+00:00",
+  "checked": "2026-12-18T23:11:30+00:00",
   "rounds": [
-   18
+   18,
+   19
   ],
   "season": "E2026"
  }

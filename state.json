@@ -448,16 +448,6 @@
  },
  "news": {
   "seen": [
-   "b00b3587cd",
-   "4977fae808",
-   "4f2c018102",
-   "68da3a839c",
-   "c26bda93f4",
-   "4f75aa9f5a",
-   "11fbb21035",
-   "c8ddd0aad4",
-   "7c9a1dc17f",
-   "4fb329dc91",
    "7862aa8a99",
    "5ab59c8efb",
    "ccad281e4b",
@@ -1047,7 +1037,17 @@
    "25b4955346",
    "024f5b938c",
    "fb18f042db",
-   "051199a0af"
+   "051199a0af",
+   "479b471525",
+   "237b8a3015",
+   "fd25f6a1c4",
+   "a62f7e684c",
+   "221c3f08d8",
+   "2a544cb6dd",
+   "c8d767d723",
+   "4203cff9e3",
+   "b153bc5b51",
+   "1bc1319b40"
   ],
   "started": [
    "Sportando",
@@ -1055,18 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Itoudis, Micic reportedly clash as Hapoel Tel Aviv practice boils over",
-    "2026-12-03T18:00+00:00"
-   ],
-   [
-    "Killian Hayes set to follow in Dante Exum's Clásico footsteps",
-    "2026-12-03T18:00+00:00"
-   ],
-   [
-    "Valencia big man Nate Reuvers has surgery on broken left foot",
-    "2026-12-03T18:00+00:00"
-   ],
    [
     "Virtus concerned over Marcus Carr’s left-hand injury: “We don’t have good feelings”",
     "2026-12-04T09:35+00:00"
@@ -1294,6 +1282,18 @@
    [
     "Dubai downs ASVEL as Petrusev powers road recovery",
     "2026-12-17T23:09+00:00"
+   ],
+   [
+    "Official: Dimitris Itoudis leaves Hapoel Tel Aviv",
+    "2026-12-18T08:29+00:00"
+   ],
+   [
+    "Pedro Martínez on Valencia departure: “Those who want to understand can understand”",
+    "2026-12-18T08:29+00:00"
+   ],
+   [
+    "Fenerbahce’s Omer Onan reveals midseason strategy: “Transfers never end”",
+    "2026-12-18T08:29+00:00"
    ]
   ]
  },
@@ -3535,7 +3535,7 @@
   "E2026_18"
  ],
  "schedule": {
-  "checked": "2026-12-17T23:09:34+00:00",
+  "checked": "2026-12-18T08:29:35+00:00",
   "rounds": [
    18
   ],

@@ -448,20 +448,6 @@
  },
  "news": {
   "seen": [
-   "7862aa8a99",
-   "5ab59c8efb",
-   "ccad281e4b",
-   "54f6d43e80",
-   "931ae24196",
-   "1517a51c4e",
-   "f611365860",
-   "2c0fab4d83",
-   "560280ec1b",
-   "4751f7ec9e",
-   "20719c6375",
-   "59030904be",
-   "f8034595b2",
-   "8090e8848b",
    "c244369d1c",
    "7474351447",
    "7d614f9d53",
@@ -1047,7 +1033,21 @@
    "c8d767d723",
    "4203cff9e3",
    "b153bc5b51",
-   "1bc1319b40"
+   "1bc1319b40",
+   "8502d673c1",
+   "01287efffa",
+   "cc536feaab",
+   "53385aeb1e",
+   "a122e31f30",
+   "3674ba6efb",
+   "4cbb093467",
+   "538197d11b",
+   "764848e91a",
+   "c589535e73",
+   "79cd3ac03f",
+   "aa3a9311ff",
+   "58d6d30352",
+   "3d124d8631"
   ],
   "started": [
    "Sportando",
@@ -1055,22 +1055,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Virtus concerned over Marcus Carr’s left-hand injury: “We don’t have good feelings”",
-    "2026-12-04T09:35+00:00"
-   ],
-   [
-    "Moneke exits the match against Fenerbahce due to injury: “He couldn’t breathe and walk”",
-    "2026-12-04T09:35+00:00"
-   ],
-   [
-    "Itoudis prepares Hapoel for Ness Ziona as Scariolo emerges as leading replacement candidate",
-    "2026-12-04T18:21+00:00"
-   ],
-   [
-    "Paris Basketball in talks with Rodrigue Beaubois over two-month deal",
-    "2026-12-04T18:21+00:00"
-   ],
    [
     "Crvena Zvezda hit with €6,000 EuroLeague fine following Virtus game",
     "2026-12-04T18:21+00:00"
@@ -1294,6 +1278,22 @@
    [
     "Fenerbahce’s Omer Onan reveals midseason strategy: “Transfers never end”",
     "2026-12-18T08:29+00:00"
+   ],
+   [
+    "Monte Morris signs with Iowa Wolves after Olympiacos stint",
+    "2026-12-18T15:15+00:00"
+   ],
+   [
+    "Barcelona’s Kevin Punter could return against Virtus Bologna",
+    "2026-12-18T15:15+00:00"
+   ],
+   [
+    "Hapoel moves closer to Jared Butler deal, Yannay targets Monday completion",
+    "2026-12-18T15:15+00:00"
+   ],
+   [
+    "Baskonia’s Zacharie Perrin diagnosed with left hamstring injury",
+    "2026-12-18T15:15+00:00"
    ]
   ]
  },
@@ -3155,7 +3155,7 @@
   },
   "injury-report-round-18-el2627": {
    "done": false,
-   "published": "2026-12-17T12:00:00.000Z",
+   "published": "2026-12-18T08:48:00.000Z",
    "round": 18,
    "teams": {
     "ASVEL": {
@@ -3535,7 +3535,7 @@
   "E2026_18"
  ],
  "schedule": {
-  "checked": "2026-12-18T08:29:35+00:00",
+  "checked": "2026-12-18T15:15:20+00:00",
   "rounds": [
    18
   ],

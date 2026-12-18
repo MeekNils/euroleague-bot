@@ -127,17 +127,20 @@
    "start": 1,
    "t": "2026-12-17T19:45+00:00"
   },
-  "E2026_42": {
-   "squad": 1,
-   "t": "2026-10-13T18:30+00:00"
+  "E2026_175": {
+   "final": 1,
+   "start": 1,
+   "t": "2026-12-18T19:30+00:00"
   },
-  "E2026_43": {
-   "squad": 1,
-   "t": "2026-10-13T18:30+00:00"
+  "E2026_177": {
+   "final": 1,
+   "start": 1,
+   "t": "2026-12-18T19:30+00:00"
   },
-  "E2026_44": {
-   "squad": 1,
-   "t": "2026-10-13T18:30+00:00"
+  "E2026_178": {
+   "final": 1,
+   "start": 1,
+   "t": "2026-12-18T19:45+00:00"
   },
   "E2026_45": {
    "squad": 1,
@@ -448,15 +451,6 @@
  },
  "news": {
   "seen": [
-   "c244369d1c",
-   "7474351447",
-   "7d614f9d53",
-   "638e34a91d",
-   "9fde82d3b2",
-   "9b1cdc2561",
-   "d4844c07b9",
-   "23666f1238",
-   "04364af973",
    "3d47dd60f5",
    "1a624a6218",
    "df6e756e24",
@@ -1047,7 +1041,16 @@
    "79cd3ac03f",
    "aa3a9311ff",
    "58d6d30352",
-   "3d124d8631"
+   "3d124d8631",
+   "5825e3e765",
+   "bd86f393c1",
+   "0f4ac8b7c3",
+   "c8b06b198f",
+   "8f17a452c5",
+   "78e7c22f57",
+   "26953fa466",
+   "a42f27f61c",
+   "42b213ec8e"
   ],
   "started": [
    "Sportando",
@@ -1055,10 +1058,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Crvena Zvezda hit with €6,000 EuroLeague fine following Virtus game",
-    "2026-12-04T18:21+00:00"
-   ],
    [
     "Marcus Carr avoids left hand fracture after injury against Partizan",
     "2026-12-04T18:21+00:00"
@@ -1294,6 +1293,10 @@
    [
     "Baskonia’s Zacharie Perrin diagnosed with left hamstring injury",
     "2026-12-18T15:15+00:00"
+   ],
+   [
+    "Baskonia loses in-form Zach Perrin to hamstring injury",
+    "2026-12-18T19:51+00:00"
    ]
   ]
  },
@@ -3154,7 +3157,7 @@
    }
   },
   "injury-report-round-18-el2627": {
-   "done": false,
+   "done": true,
    "published": "2026-12-18T08:48:00.000Z",
    "round": 18,
    "teams": {

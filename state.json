@@ -451,13 +451,6 @@
  },
  "news": {
   "seen": [
-   "ef44ded06b",
-   "098fd8026e",
-   "5407c79f78",
-   "77a51265a2",
-   "9ee0780ec0",
-   "949087ad5c",
-   "cb59c32bb1",
    "478ed349dd",
    "3596c2d2db",
    "669441a55e",
@@ -1050,7 +1043,14 @@
    "95fcccd734",
    "3c483bc10d",
    "10d686b11f",
-   "8a525c207c"
+   "8a525c207c",
+   "d76baba040",
+   "5914f87be3",
+   "134d41954f",
+   "8e99111be5",
+   "a3d70cc7aa",
+   "bd9472aa29",
+   "7c1c454548"
   ],
   "started": [
    "Sportando",
@@ -1058,10 +1058,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Partizan, Luka Vildoza suffers serious injury: left hand metacarpal fracture",
-    "2026-12-05T17:53+00:00"
-   ],
    [
     "Metecan Birsen discharged from hospital following terrifying head injury",
     "2026-12-05T17:53+00:00"
@@ -1297,6 +1293,10 @@
    [
     "Jasikevicius puts family above wins, fully supports Baldwin’s paternity leave",
     "2026-12-19T13:40+00:00"
+   ],
+   [
+    "Besiktas reach agreement with Reggie Perry as big man leaves Bosna Sarajevo",
+    "2026-12-19T21:07+00:00"
    ]
   ]
  },

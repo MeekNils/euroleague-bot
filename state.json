@@ -451,22 +451,6 @@
  },
  "news": {
   "seen": [
-   "413ec18252",
-   "5fece6feea",
-   "4f264dcc88",
-   "ae6cf458ee",
-   "529218af7c",
-   "8394096b2d",
-   "6e3e3cd442",
-   "47ff07c4a0",
-   "ee521af105",
-   "04857dbf98",
-   "e4bf9cbae7",
-   "5f109bb9c3",
-   "bb7ca1a870",
-   "c0d09d0848",
-   "2e217ab014",
-   "ad748484ff",
    "c3a1b0f56a",
    "727736493b",
    "014d224c57",
@@ -1050,7 +1034,23 @@
    "0fa0f8de86",
    "b22837ab9c",
    "e1ca724125",
-   "4b114395c8"
+   "4b114395c8",
+   "5e97258abe",
+   "bedfac171b",
+   "565897ac43",
+   "c25643ab7e",
+   "7339b01d7b",
+   "4bc9fd2269",
+   "c18b773963",
+   "db900a7962",
+   "bdd5ec32e1",
+   "d20a757ef2",
+   "237b65469e",
+   "fa05f5bf9b",
+   "bcbf27e0ec",
+   "5b8afaf548",
+   "052eadba5f",
+   "95fcccd734"
   ],
   "started": [
    "Sportando",
@@ -1058,18 +1058,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Luca Vildoza to undergo surgery after suffering hand fracture",
-    "2026-12-05T01:06+00:00"
-   ],
-   [
-    "Tony Parker leaves press conference with no journalists present",
-    "2026-12-05T01:06+00:00"
-   ],
-   [
-    "Sylvain Francisco sparks Panathinaikos comeback at Besiktas",
-    "2026-12-05T01:06+00:00"
-   ],
    [
     "Partizan, Luka Vildoza suffers serious injury: left hand metacarpal fracture",
     "2026-12-05T17:53+00:00"
@@ -1297,6 +1285,18 @@
    [
     "Sasha Vezenkov joins 4,000-point club as Olympiacos tames Partizan",
     "2026-12-18T23:11+00:00"
+   ],
+   [
+    "Dorsey suspended indefinitely by Olympiacos after clash with fans",
+    "2026-12-19T13:40+00:00"
+   ],
+   [
+    "T.J. Warren leaves Paris Basketball for personal reasons",
+    "2026-12-19T13:40+00:00"
+   ],
+   [
+    "Jasikevicius puts family above wins, fully supports Baldwin’s paternity leave",
+    "2026-12-19T13:40+00:00"
    ]
   ]
  },

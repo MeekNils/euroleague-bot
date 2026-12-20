@@ -451,17 +451,6 @@
  },
  "news": {
   "seen": [
-   "478ed349dd",
-   "3596c2d2db",
-   "669441a55e",
-   "b7970740d8",
-   "8762506aaf",
-   "a221b0e861",
-   "7ec601ecb5",
-   "5644ef7b81",
-   "c5124ab419",
-   "daad78f184",
-   "1834991f18",
    "80d49011fd",
    "079e50f0df",
    "6e085dfb34",
@@ -1050,7 +1039,18 @@
    "8e99111be5",
    "a3d70cc7aa",
    "bd9472aa29",
-   "7c1c454548"
+   "7c1c454548",
+   "fa08350e19",
+   "f1ac560675",
+   "2c67653d16",
+   "41e404cebb",
+   "997764a1f9",
+   "2d5bb19780",
+   "76fa4eabc6",
+   "c32fbc9b17",
+   "42ca4d76d4",
+   "6b9cc1ba99",
+   "12e1bb0bed"
   ],
   "started": [
    "Sportando",
@@ -1058,10 +1058,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Metecan Birsen discharged from hospital following terrifying head injury",
-    "2026-12-05T17:53+00:00"
-   ],
    [
     "Rodrigue Beaubois returns to France, joins Paris Basketball",
     "2026-12-05T23:39+00:00"
@@ -1297,6 +1293,10 @@
    [
     "Besiktas reach agreement with Reggie Perry as big man leaves Bosna Sarajevo",
     "2026-12-19T21:07+00:00"
+   ],
+   [
+    "Official: Sergio Scariolo appointed Hapoel Tel Aviv head coach through 2030",
+    "2026-12-20T08:40+00:00"
    ]
   ]
  },
@@ -3538,7 +3538,7 @@
   "E2026_18"
  ],
  "schedule": {
-  "checked": "2026-12-20T02:26:57+00:00",
+  "checked": "2026-12-20T08:40:00+00:00",
   "rounds": [
    19
   ],

@@ -451,16 +451,6 @@
  },
  "news": {
   "seen": [
-   "80d49011fd",
-   "079e50f0df",
-   "6e085dfb34",
-   "23e85bc7e6",
-   "522f3ac5fc",
-   "17549744cf",
-   "73b45e4cb1",
-   "94b96f75f3",
-   "cff77aa094",
-   "12a936ed7e",
    "abc24b1722",
    "208958527d",
    "aef7348be0",
@@ -1050,7 +1040,17 @@
    "c32fbc9b17",
    "42ca4d76d4",
    "6b9cc1ba99",
-   "12e1bb0bed"
+   "12e1bb0bed",
+   "cd9da6ff5f",
+   "212e92d486",
+   "87ea3fc763",
+   "003503d69d",
+   "9d6dffe043",
+   "8b09dd17f5",
+   "4b488b21ef",
+   "fdbfc71715",
+   "642142fa87",
+   "b703b92f76"
   ],
   "started": [
    "Sportando",
@@ -1058,18 +1058,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Rodrigue Beaubois returns to France, joins Paris Basketball",
-    "2026-12-05T23:39+00:00"
-   ],
-   [
-    "Hapoel Tel Aviv, Scariolo emerges as a possible replacement for Itoudis",
-    "2026-12-06T13:43+00:00"
-   ],
-   [
-    "Paris Basketball, Tyson Etienne sidelined with a fracture to his right pinky finger",
-    "2026-12-06T13:43+00:00"
-   ],
    [
     "Olympiacos denies talks about negotiations with PAOK for Tyler Dorsey",
     "2026-12-06T13:43+00:00"
@@ -1297,6 +1285,18 @@
    [
     "Official: Sergio Scariolo appointed Hapoel Tel Aviv head coach through 2030",
     "2026-12-20T08:40+00:00"
+   ],
+   [
+    "Messina set to enter Virtus 100 Hall of Fame: “There have been tensions, but I appreciate Zanetti’s gesture”",
+    "2026-12-20T14:51+00:00"
+   ],
+   [
+    "Official: Reggie Perry signs with Besiktas",
+    "2026-12-20T14:51+00:00"
+   ],
+   [
+    "Yabusele avoids serious injury but will miss the clash against Dubai",
+    "2026-12-20T14:51+00:00"
    ]
   ]
  },
@@ -3538,7 +3538,7 @@
   "E2026_18"
  ],
  "schedule": {
-  "checked": "2026-12-20T08:40:00+00:00",
+  "checked": "2026-12-20T14:51:10+00:00",
   "rounds": [
    19
   ],

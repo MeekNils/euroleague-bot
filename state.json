@@ -451,17 +451,6 @@
  },
  "news": {
   "seen": [
-   "a13dfeaaa4",
-   "740934ef01",
-   "b7af8f2460",
-   "39f8fe1e7b",
-   "12992929df",
-   "4011e2d39c",
-   "c494cf95ed",
-   "cbdda6db0b",
-   "a15ae8a390",
-   "10627e3451",
-   "0a50f905e8",
    "03eb3b26b8",
    "128cffe310",
    "2c6e804f29",
@@ -1050,7 +1039,18 @@
    "2ffce5a599",
    "d0c9e7fd19",
    "85405b3a8e",
-   "c3a83685a6"
+   "c3a83685a6",
+   "c76128ed7f",
+   "b5223b00b7",
+   "d554919203",
+   "e496eb896b",
+   "82814a44ca",
+   "9fa3718a46",
+   "17a78289ff",
+   "e7eaa83f8e",
+   "8d176781b1",
+   "5dd71d5f3c",
+   "612ada9ba4"
   ],
   "started": [
    "Sportando",
@@ -1058,14 +1058,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Patty Mills stuck in the USA, could miss next EuroLeague game",
-    "2026-12-09T00:03+00:00"
-   ],
-   [
-    "Hapoel Tel Aviv pursuing Chris Jones return, accelerating talks for Trieste’s LaJae Jones",
-    "2026-12-09T11:06+00:00"
-   ],
    [
     "ASVEL’s Yves Pons sidelined for several weeks with ankle injury",
     "2026-12-10T01:28+00:00"
@@ -1297,6 +1289,14 @@
    [
     "Eugene German signs with Bayern for the rest of the season",
     "2026-12-21T17:00+00:00"
+   ],
+   [
+    "Beşiktaş vs. Fenerbahçe: Turkey’s new marquee rivalry returns to the EuroLeague",
+    "2026-12-21T23:30+00:00"
+   ],
+   [
+    "Barcelona: Laporta blocked Sekulic dismissal over costs, per Encestando",
+    "2026-12-21T23:30+00:00"
    ]
   ]
  },
@@ -3408,6 +3408,7 @@
     },
     "Besiktas": {
      "n": [
+      "b0460f961b",
       "924d3ccb25",
       "65e944c3fb",
       "6b1e93c660",
@@ -3597,7 +3598,7 @@
   "E2026_18"
  ],
  "schedule": {
-  "checked": "2026-12-21T17:00:28+00:00",
+  "checked": "2026-12-21T23:30:10+00:00",
   "rounds": [
    19
   ],

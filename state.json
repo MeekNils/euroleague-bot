@@ -451,28 +451,6 @@
  },
  "news": {
   "seen": [
-   "aef7348be0",
-   "46180f2e70",
-   "0d767c8fed",
-   "4e698e18a2",
-   "f03d72855f",
-   "c04aa871f0",
-   "cfb5a93ec4",
-   "d33e91c903",
-   "7f814e25bd",
-   "c95b0e548a",
-   "5b9d876ad7",
-   "da4081ee1d",
-   "f38ec12ebd",
-   "e1d0d28a6b",
-   "48fc26c249",
-   "8a1d7cd8dd",
-   "49edabbe21",
-   "fb035dea41",
-   "b66ed73abb",
-   "cf53652818",
-   "458b3dfc6e",
-   "7290ad3d95",
    "a13dfeaaa4",
    "740934ef01",
    "b7af8f2460",
@@ -1050,7 +1028,29 @@
    "642142fa87",
    "b703b92f76",
    "8050c82d9b",
-   "c2c6907f33"
+   "c2c6907f33",
+   "58aaed1d0e",
+   "680abd54f4",
+   "41492ffd03",
+   "5062ac0f2d",
+   "61d8ed027e",
+   "bde2156cc3",
+   "beda8b674f",
+   "edbc957749",
+   "c2de7da283",
+   "f30156dbcd",
+   "949fa3bfb7",
+   "942106b7b5",
+   "ef508327f5",
+   "556268d081",
+   "854ad9f5f3",
+   "d4a2275e51",
+   "eed0c66a1c",
+   "db0e1c0bc6",
+   "2ffce5a599",
+   "d0c9e7fd19",
+   "85405b3a8e",
+   "c3a83685a6"
   ],
   "started": [
    "Sportando",
@@ -1058,26 +1058,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Olympiacos denies talks about negotiations with PAOK for Tyler Dorsey",
-    "2026-12-06T13:43+00:00"
-   ],
-   [
-    "D’Angelo Russell leaves China, offered to EuroLeague teams",
-    "2026-12-07T12:13+00:00"
-   ],
-   [
-    "Tadas Sedekerskis and Kenneth Faried return to Baskonia practice",
-    "2026-12-08T02:03+00:00"
-   ],
-   [
-    "Hapoel Tel Aviv owner Yannay reportedly regrets stepping back; Dedas considered as interim coach",
-    "2026-12-08T13:05+00:00"
-   ],
-   [
-    "Ergin Ataman reportedly rejected Hapoel approach; Scariolo remains a replacement candidate",
-    "2026-12-08T13:05+00:00"
-   ],
    [
     "Patty Mills stuck in the USA, could miss next EuroLeague game",
     "2026-12-09T00:03+00:00"
@@ -1297,6 +1277,26 @@
    [
     "Yabusele avoids serious injury but will miss the clash against Dubai",
     "2026-12-20T14:51+00:00"
+   ],
+   [
+    "Hapoel Tel Aviv officially signs Jared Butler through 2029",
+    "2026-12-21T17:00+00:00"
+   ],
+   [
+    "Zalgiris closing in on Darius Songaila as new head coach",
+    "2026-12-21T17:00+00:00"
+   ],
+   [
+    "Paris Basketball consider TJ Warren replacement as Lefèvre addresses market options",
+    "2026-12-21T17:00+00:00"
+   ],
+   [
+    "Vanja Marinkovic out with knee pain, Luca Vildoza resumes light training",
+    "2026-12-21T17:00+00:00"
+   ],
+   [
+    "Eugene German signs with Bayern for the rest of the season",
+    "2026-12-21T17:00+00:00"
    ]
   ]
  },
@@ -3358,166 +3358,225 @@
     }
    }
   },
-  "injury-report-round-9-fantasy": {
-   "done": true,
-   "published": "2026-10-30T12:49:00.000Z",
-   "round": 9,
+  "injury-report-round-19-el2627": {
+   "done": false,
+   "published": "2026-12-21T16:00:00.000Z",
+   "round": 19,
    "teams": {
     "ASVEL": {
      "n": [
-      "56ee26a5d0",
-      "1f64533a08",
-      "6e720183cd"
+      "320993637d",
+      "0db8dd4bac",
+      "e025669b00",
+      "9a68eff478",
+      "dd358e5bce",
+      "d121b00bf1"
      ],
-     "s": "60fcfbd954"
+     "s": "b865784f35"
     },
     "Barcelona": {
      "n": [
-      "12358f1d9e",
-      "21a131ff03"
+      "b82fdf0a01",
+      "33b03752e7",
+      "d961dd63d7",
+      "eee8fbbd59",
+      "2d967ded9c",
+      "a98960cc8c",
+      "3b575e308e",
+      "b9fcc4bb69"
      ],
-     "s": "9820bc18ad"
+     "s": "862536c4e5"
     },
     "Baskonia": {
      "n": [
-      "20c52b4096",
-      "6c44437762",
-      "dede3a5eeb",
-      "c574c3229a"
+      "e3fc8d597a",
+      "aa6d942ff2",
+      "c1e3372084",
+      "024078d9f8"
      ],
-     "s": "139caf616f"
+     "s": "4bdf8304d0"
     },
     "Bayern": {
      "n": [
-      "dd38d0c4ae",
-      "6e83d2ccd7",
-      "0eee54830e"
+      "f5f824bccd",
+      "a1b8bd0591",
+      "69dabbed17",
+      "81a61c42dd",
+      "0ba71610ec"
      ],
-     "s": "109c944f14"
+     "s": "99f1b37cb3"
     },
     "Besiktas": {
      "n": [
-      "04d0b80304",
-      "7c961473e3",
-      "1c88b7fe35"
+      "924d3ccb25",
+      "65e944c3fb",
+      "6b1e93c660",
+      "5beded839a",
+      "13fffaae93"
      ],
-     "s": "d946bd8b71"
+     "s": "811a087d37"
     },
     "Crvena Zvezda": {
      "n": [
-      "8a83121519",
-      "5496a2b6e3"
+      "958f10edf5",
+      "f74513fc8a",
+      "e8318505c3",
+      "527df48ec5",
+      "c61e1b775c",
+      "e8318505c3",
+      "3c455c50d7",
+      "a6803e2ade"
      ],
-     "s": "1d3180f1c8"
+     "s": "866709d176"
     },
     "Dubai": {
      "n": [
-      "dfebe1c132",
-      "6e4119488f",
-      "05addfbd06"
+      "b28b707082",
+      "950cc814f5",
+      "cb166424ba",
+      "eeb549f0da",
+      "66bdd3a4d6"
      ],
-     "s": "ed1592a169"
+     "s": "1d816505f6"
     },
     "Efes": {
      "n": [
-      "20a9db6730",
-      "bacbfb28e8",
-      "4492faa90b",
-      "dad5b88c9e"
+      "8aa7335b01",
+      "633bad9643",
+      "645bb55df1",
+      "111ab349a4",
+      "b248758c8d"
      ],
-     "s": "217af75ad4"
+     "s": "31a1e17365"
     },
     "Fenerbahce": {
      "n": [
-      "01fb563062",
-      "73222af2a0"
+      "a78b32fa23",
+      "f397efb556",
+      "aecaea921f",
+      "4b6f152917"
      ],
-     "s": "c69a2ee16c"
+     "s": "c1ac4706b2"
     },
     "Hapoel": {
      "n": [
-      "e3966146e7"
+      "45d3901fdf",
+      "ed9f26544c",
+      "0d7fec8b52",
+      "5af3f59df1",
+      "30b357951d",
+      "7a187a0084",
+      "c651bfa536",
+      "a22164bfef"
      ],
-     "s": "a809d51cdc"
+     "s": "653ec4bf7a"
     },
     "Maccabi": {
      "n": [
-      "513a649213",
-      "0d17f7a331"
+      "f1f22613cc",
+      "afc5921fd6",
+      "dfa13918fe",
+      "f4c4c0dd23"
      ],
-     "s": "69e8f872bc"
+     "s": "aa87dae23e"
     },
     "Milan": {
      "n": [
-      "aecb56a1cc"
+      "d597109b5a",
+      "bea868da01",
+      "08204cb7f9",
+      "b1919288e9",
+      "7f0e4ca437",
+      "13683d43a8",
+      "2b0d4e5aa7",
+      "f936e1ee09"
      ],
-     "s": "2318f666cd"
+     "s": "3494e67bed"
     },
     "Olympiacos": {
      "n": [
-      "a27032fb7c",
-      "4d1a0ee6de",
-      "5f889ac785",
-      "faaf809342"
+      "482ad346fd",
+      "056aa7f4c6",
+      "0cb96686f7",
+      "10deaba332",
+      "36f08a5605",
+      "46bd42ee48",
+      "27c7dcaa5e"
      ],
-     "s": "91064b313f"
+     "s": "416d7a98ac"
     },
     "Panathinaikos": {
      "n": [
-      "2946aa7907",
-      "27841f60d1",
-      "486fec9daf"
+      "ea1fed63a6",
+      "7fae5f4292",
+      "6650e9d223",
+      "80514bb58d",
+      "db38db1177",
+      "cba730ec8a"
      ],
-     "s": "27c708ff79"
+     "s": "475e978611"
     },
     "Paris": {
      "n": [
-      "a2aacbf197",
-      "2a90572a1b",
-      "acd2f237b3",
-      "bfb2c8f604"
+      "aabf859008",
+      "b6354d4003",
+      "b5f12ff622",
+      "f76091d010",
+      "75aac146d7",
+      "d099c72de2"
      ],
-     "s": "2e76f964f4"
+     "s": "0a33565d13"
     },
     "Partizan": {
      "n": [
-      "b2d8ce848b",
-      "ee69796a9e",
-      "602b28c5f9",
-      "0d865f2153",
-      "a7a0668519"
+      "383fe8b3e7",
+      "35532cf055",
+      "d8ae26dfcb",
+      "6d53de986c",
+      "5ce409245e"
      ],
-     "s": "4077247311"
+     "s": "ea80df86cb"
     },
     "Real Madrid": {
      "n": [
-      "d2995163d6",
-      "67a2f118b7",
-      "7035268184",
-      "af54b238d8",
-      "2264b6f139"
+      "5c429f5db0",
+      "928ea6efd6",
+      "5c92ed80cf",
+      "f664c32abb",
+      "f4cf6abfad",
+      "b873626404"
      ],
-     "s": "f27056e80e"
+     "s": "14e6a58d8c"
     },
     "Valencia": {
      "n": [
-      "cae0bf1e01"
+      "4cfa78876e",
+      "fff4e8b204",
+      "50c7ee9161",
+      "fedc74c122",
+      "49b28da8a2"
      ],
-     "s": "2e1881ad24"
+     "s": "90b20c93ee"
     },
     "Virtus": {
      "n": [
-      "f37517acaa"
+      "d2a5f5a204",
+      "61cdedc996",
+      "43e80617f9",
+      "d6e35a7530",
+      "f47d066bbc"
      ],
-     "s": "ebb8e68cd7"
+     "s": "02a5701557"
     },
     "Zalgiris": {
      "n": [
-      "6cfaef60d0",
-      "c201b485b3",
-      "6e41473cec"
+      "4981eab6a4",
+      "9569abb89f",
+      "a90da24423",
+      "36bea398b8",
+      "b1b58bb462"
      ],
-     "s": "d87f3834e7"
+     "s": "66ec30d904"
     }
    }
   }
@@ -3538,7 +3597,7 @@
   "E2026_18"
  ],
  "schedule": {
-  "checked": "2026-12-21T07:23:38+00:00",
+  "checked": "2026-12-21T17:00:28+00:00",
   "rounds": [
    19
   ],

@@ -451,14 +451,6 @@
  },
  "news": {
   "seen": [
-   "03eb3b26b8",
-   "128cffe310",
-   "2c6e804f29",
-   "d2ff1282a6",
-   "ddc077bb5e",
-   "cf968bedb6",
-   "bafd215c36",
-   "8bcfdb91e5",
    "28d2822580",
    "44e26926cf",
    "99bb707eed",
@@ -1050,7 +1042,15 @@
    "e7eaa83f8e",
    "8d176781b1",
    "5dd71d5f3c",
-   "612ada9ba4"
+   "612ada9ba4",
+   "a7a3b26470",
+   "bf355f1b98",
+   "cbaebb9c29",
+   "d0cd2e882c",
+   "7650a3e0a1",
+   "c39de015c9",
+   "572c77f3c6",
+   "46d370fb1c"
   ],
   "started": [
    "Sportando",
@@ -3360,7 +3360,7 @@
   },
   "injury-report-round-19-el2627": {
    "done": false,
-   "published": "2026-12-21T16:00:00.000Z",
+   "published": "2026-12-22T09:21:00.000Z",
    "round": 19,
    "teams": {
     "ASVEL": {
@@ -3408,7 +3408,7 @@
     },
     "Besiktas": {
      "n": [
-      "b0460f961b",
+      "8d00e8ccb3",
       "924d3ccb25",
       "65e944c3fb",
       "6b1e93c660",
@@ -3598,7 +3598,7 @@
   "E2026_18"
  ],
  "schedule": {
-  "checked": "2026-12-21T23:30:10+00:00",
+  "checked": "2026-12-22T11:29:43+00:00",
   "rounds": [
    19
   ],

@@ -158,29 +158,21 @@
    "squad": 1,
    "t": "2026-12-22T19:30+00:00"
   },
-  "E2026_51": {
-   "final": 1,
+  "E2026_186": {
    "squad": 1,
-   "start": 1,
-   "t": "2026-10-15T18:30+00:00"
+   "t": "2026-12-23T19:00+00:00"
   },
-  "E2026_52": {
-   "final": 1,
+  "E2026_188": {
    "squad": 1,
-   "start": 1,
-   "t": "2026-10-15T18:30+00:00"
+   "t": "2026-12-23T18:00+00:00"
   },
-  "E2026_53": {
-   "final": 1,
+  "E2026_189": {
    "squad": 1,
-   "start": 1,
-   "t": "2026-10-15T19:00+00:00"
+   "t": "2026-12-23T19:05+00:00"
   },
-  "E2026_55": {
-   "final": 1,
+  "E2026_190": {
    "squad": 1,
-   "start": 1,
-   "t": "2026-10-16T17:00+00:00"
+   "t": "2026-12-23T19:30+00:00"
   },
   "E2026_56": {
    "final": 1,
@@ -449,20 +441,6 @@
  },
  "news": {
   "seen": [
-   "8c4ba2fb77",
-   "0343b76351",
-   "8842b5230b",
-   "434944d09e",
-   "bac7ba9f2f",
-   "23ab7c014f",
-   "1e179d25ed",
-   "18e1d3eaea",
-   "db4c9af0ec",
-   "c0edf40687",
-   "4332c4c7ef",
-   "ff6214b98a",
-   "04c211a836",
-   "1332b9bc6f",
    "e143f84b09",
    "d12c733fae",
    "1ec2f34834",
@@ -1048,7 +1026,21 @@
    "a9b388bc08",
    "44c483d80d",
    "05f019d9e5",
-   "bb87c3b03b"
+   "bb87c3b03b",
+   "c44000b5b3",
+   "df402daaa1",
+   "ba190ef74f",
+   "f662aa184e",
+   "b139b87756",
+   "e741713165",
+   "ddc54311b6",
+   "9bb31dcad6",
+   "7a0309738d",
+   "90b377e931",
+   "2068af2db8",
+   "6f51f21693",
+   "40f2542c4d",
+   "c180a85680"
   ],
   "started": [
    "Sportando",
@@ -1056,26 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Zeljko Obradovic renews rivalry with old foe as Greens target Reds' throne",
-    "2026-12-10T01:28+00:00"
-   ],
-   [
-    "Hapoel Tel Aviv’s Micic reportedly unlikely to play against ASVEL amid Itoudis tension",
-    "2026-12-10T15:55+00:00"
-   ],
-   [
-    "Barcelona’s Dario Brizuela misses Partizan trip due to injury",
-    "2026-12-10T15:55+00:00"
-   ],
-   [
-    "Scariolo reportedly signs with Hapoel Tel Aviv as Itoudis coaches his final game",
-    "2026-12-11T07:59+00:00"
-   ],
-   [
-    "Virtus Bologna, no official Panathinaikos offer for Aliou Diarra so far",
-    "2026-12-11T07:59+00:00"
-   ],
    [
     "Fenerbahce finishes strong to extend derby dominance over Efes",
     "2026-12-11T07:59+00:00"
@@ -1295,6 +1267,26 @@
    [
     "Ettore Messina: My resignation in Milan was the right decision. My departure also left some wounds.",
     "2026-12-23T10:29+00:00"
+   ],
+   [
+    "Barcelona’s Sekulic relieved after ASVEL comeback: “The most important thing was to win”",
+    "2026-12-23T17:30+00:00"
+   ],
+   [
+    "Real Madrid’s Martínez on leaving Nick Smith out: “I’m ultimately responsible”",
+    "2026-12-23T17:30+00:00"
+   ],
+   [
+    "Zalgiris officially appoints Darius Songaila through 2028",
+    "2026-12-23T17:30+00:00"
+   ],
+   [
+    "Tomas Satoransky reportedly pushes for Hapoel Tel Aviv exit",
+    "2026-12-23T17:30+00:00"
+   ],
+   [
+    "Latest disciplinary decisions",
+    "2026-12-23T17:30+00:00"
    ]
   ]
  },
@@ -3358,7 +3350,7 @@
   },
   "injury-report-round-19-el2627": {
    "done": false,
-   "published": "2026-12-22T16:10:00.000Z",
+   "published": "2026-12-23T10:40:00.000Z",
    "round": 19,
    "teams": {
     "ASVEL": {
@@ -3598,7 +3590,7 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-23T10:29:02+00:00",
+  "checked": "2026-12-23T17:30:13+00:00",
   "rounds": [
    19
   ],

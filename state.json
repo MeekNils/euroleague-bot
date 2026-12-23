@@ -449,13 +449,6 @@
  },
  "news": {
   "seen": [
-   "86fd064272",
-   "89acf9217c",
-   "7aef562205",
-   "d188b4c3c7",
-   "36ed76dc89",
-   "3747257d04",
-   "51cbad0ffc",
    "8c4ba2fb77",
    "0343b76351",
    "8842b5230b",
@@ -1048,7 +1041,14 @@
    "5a237ee455",
    "f425b6609f",
    "f2f03e83f8",
-   "489177123e"
+   "489177123e",
+   "6d1c2cf307",
+   "028e31f499",
+   "9bf86e4439",
+   "a9b388bc08",
+   "44c483d80d",
+   "05f019d9e5",
+   "bb87c3b03b"
   ],
   "started": [
    "Sportando",
@@ -1056,10 +1056,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Maccabi fines Daniel Theis $10,000; center available against Virtus",
-    "2026-12-10T01:28+00:00"
-   ],
    [
     "Zeljko Obradovic renews rivalry with old foe as Greens target Reds' throne",
     "2026-12-10T01:28+00:00"
@@ -1295,6 +1291,10 @@
    [
     "Zalgiris targets Omer Yurtseven for frontcourt reinforcement",
     "2026-12-22T18:11+00:00"
+   ],
+   [
+    "Ettore Messina: My resignation in Milan was the right decision. My departure also left some wounds.",
+    "2026-12-23T10:29+00:00"
    ]
   ]
  },
@@ -3598,7 +3598,7 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-23T03:18:37+00:00",
+  "checked": "2026-12-23T10:29:02+00:00",
   "rounds": [
    19
   ],

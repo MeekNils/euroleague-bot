@@ -441,23 +441,6 @@
  },
  "news": {
   "seen": [
-   "e143f84b09",
-   "d12c733fae",
-   "1ec2f34834",
-   "44a26b1b97",
-   "fb8c7a5924",
-   "c36407d0ff",
-   "b4f4fc5ac2",
-   "1620e2582f",
-   "f3c0b28c63",
-   "5f5045c0c0",
-   "6e75a21667",
-   "f89a3ca058",
-   "d671b36239",
-   "baa6b84043",
-   "9131290243",
-   "2218b845ca",
-   "1a605273b4",
    "60f8536ccd",
    "5b0d6bf2c3",
    "9ff316ae26",
@@ -1040,7 +1023,24 @@
    "2068af2db8",
    "6f51f21693",
    "40f2542c4d",
-   "c180a85680"
+   "c180a85680",
+   "617e7a846d",
+   "606043c673",
+   "230b90af98",
+   "d35d33156a",
+   "2149449820",
+   "9453d60422",
+   "00013a1eed",
+   "2bc8277c17",
+   "f5ebe34d75",
+   "2f7d84a8e6",
+   "e53a63302c",
+   "c13b095779",
+   "7fe40906f7",
+   "30b929feb0",
+   "d42600f191",
+   "109f0c08f1",
+   "5588cd8381"
   ],
   "started": [
    "Sportando",
@@ -1048,22 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Fenerbahce finishes strong to extend derby dominance over Efes",
-    "2026-12-11T07:59+00:00"
-   ],
-   [
-    "Sasha Vezenkov ruled out for Olympiacos derby matchup against Panathinaikos",
-    "2026-12-12T01:22+00:00"
-   ],
-   [
-    "Collin Malcolm out 4-6 weeks with hamstring tear",
-    "2026-12-12T01:22+00:00"
-   ],
-   [
-    "Zalgiris, Dainius Adomaitis emerges as top choice to replace Masiulis",
-    "2026-12-12T15:43+00:00"
-   ],
    [
     "Marko Guduric sidelined for at least three weeks with ankle injury",
     "2026-12-12T15:43+00:00"
@@ -1287,6 +1271,22 @@
    [
     "Latest disciplinary decisions",
     "2026-12-23T17:30+00:00"
+   ],
+   [
+    "Olimpia Milano extend winning streak to eight games with victory over Paris Basketball",
+    "2026-12-23T22:06+00:00"
+   ],
+   [
+    "SKAI/SportFM TV secures EuroLeague rights in Greece in landmark deal",
+    "2026-12-23T22:06+00:00"
+   ],
+   [
+    "Leandro Bolmaro suffered a concussion in the game vs Paris",
+    "2026-12-23T22:06+00:00"
+   ],
+   [
+    "Disciplined Dubai holds off Panathinaikos at home",
+    "2026-12-23T22:06+00:00"
    ]
   ]
  },
@@ -3349,7 +3349,7 @@
    }
   },
   "injury-report-round-19-el2627": {
-   "done": false,
+   "done": true,
    "published": "2026-12-23T10:40:00.000Z",
    "round": 19,
    "teams": {

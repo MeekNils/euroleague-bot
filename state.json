@@ -441,12 +441,6 @@
  },
  "news": {
   "seen": [
-   "94b196db90",
-   "328bd59b37",
-   "512fdf9e65",
-   "10144e9277",
-   "c8cc49934e",
-   "c5f02f60f6",
    "85cdd547f5",
    "c47c53e239",
    "de219c751d",
@@ -1040,7 +1034,13 @@
    "380a2f6776",
    "3753668197",
    "cbc23f3d87",
-   "c660aded81"
+   "c660aded81",
+   "8564b477f6",
+   "07a5d43a05",
+   "b337724ae6",
+   "6da18e211e",
+   "05f850a1d3",
+   "5abd7eb254"
   ],
   "started": [
    "Sportando",
@@ -1048,10 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Olympiacos optimistic over McKissic return as buy out talks resume",
-    "2026-12-13T21:25+00:00"
-   ],
    [
     "Barcelona’s Justin Minaya out for around three weeks with calf injury",
     "2026-12-13T21:25+00:00"
@@ -1287,6 +1283,10 @@
    [
     "Euroleague confirms Greek TV rights deal: “Testament to the unprecedented momentum”",
     "2026-12-24T16:39+00:00"
+   ],
+   [
+    "Olympiacos reportedly working to bring Jordan Loyd to Athens",
+    "2026-12-24T21:32+00:00"
    ]
   ]
  },

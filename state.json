@@ -441,11 +441,6 @@
  },
  "news": {
   "seen": [
-   "60f8536ccd",
-   "5b0d6bf2c3",
-   "9ff316ae26",
-   "2d0ef4e2e5",
-   "add9ccb603",
    "7d44c9b2d8",
    "6083836a53",
    "10edbd6d66",
@@ -1040,7 +1035,12 @@
    "30b929feb0",
    "d42600f191",
    "109f0c08f1",
-   "5588cd8381"
+   "5588cd8381",
+   "346cf56146",
+   "86cfd223f3",
+   "08b27c3bb7",
+   "2066d87d2e",
+   "efd32aae0b"
   ],
   "started": [
    "Sportando",
@@ -1048,10 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Marko Guduric sidelined for at least three weeks with ankle injury",
-    "2026-12-12T15:43+00:00"
-   ],
    [
     "Daniel Theis Reportedly set to leave Maccabi Tel Aviv",
     "2026-12-13T21:25+00:00"
@@ -1287,6 +1283,10 @@
    [
     "Disciplined Dubai holds off Panathinaikos at home",
     "2026-12-23T22:06+00:00"
+   ],
+   [
+    "Crvena Zvezda rules out further departures",
+    "2026-12-24T02:34+00:00"
    ]
   ]
  },
@@ -3590,10 +3590,8 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-23T17:30:13+00:00",
-  "rounds": [
-   19
-  ],
+  "checked": "2026-12-24T02:34:46+00:00",
+  "rounds": [],
   "season": "E2026"
  }
 }

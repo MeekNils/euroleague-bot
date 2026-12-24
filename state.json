@@ -441,23 +441,6 @@
  },
  "news": {
   "seen": [
-   "ee8f4c00e4",
-   "2df18a49cb",
-   "f287a09f4c",
-   "3c31d0cf90",
-   "b139ed23f4",
-   "639d0161cc",
-   "55adf6f154",
-   "4c63d61e09",
-   "e9e20baefd",
-   "4f86e0014a",
-   "f6ac58383a",
-   "5bcb5b7dd1",
-   "c4c583550c",
-   "0646a183ee",
-   "ea608bcdc6",
-   "d25a404031",
-   "717fe9a966",
    "94b196db90",
    "328bd59b37",
    "512fdf9e65",
@@ -1040,7 +1023,24 @@
    "6e551532d5",
    "1b716d8a18",
    "76bc246e03",
-   "5b0aefac42"
+   "5b0aefac42",
+   "7091cfbcd7",
+   "dc677cb619",
+   "3cec7f3b46",
+   "0ad6307735",
+   "df164061f7",
+   "48cdb6c720",
+   "1811dc7550",
+   "1e532d0795",
+   "3b5a2e0d96",
+   "430b29fbf4",
+   "7cf5662f98",
+   "e86bfb5317",
+   "05c4b00750",
+   "380a2f6776",
+   "3753668197",
+   "cbc23f3d87",
+   "c660aded81"
   ],
   "started": [
    "Sportando",
@@ -1048,22 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Daniel Theis Reportedly set to leave Maccabi Tel Aviv",
-    "2026-12-13T21:25+00:00"
-   ],
-   [
-    "Dainius Adomaitis rejects Zalgiris coaching offer",
-    "2026-12-13T21:25+00:00"
-   ],
-   [
-    "Olimpia Milano: Banchi rules out signing a replacement for injured Guduric",
-    "2026-12-13T21:25+00:00"
-   ],
-   [
-    "Olympiacos resumes McKissic buyout talks, remains interested in Chris Jones",
-    "2026-12-13T21:25+00:00"
-   ],
    [
     "Olympiacos optimistic over McKissic return as buy out talks resume",
     "2026-12-13T21:25+00:00"
@@ -1287,6 +1271,22 @@
    [
     "Crvena Zvezda rules out further departures",
     "2026-12-24T02:34+00:00"
+   ],
+   [
+    "Leandro Bolmaro to leave hospital today after negative tests, including shoulder MRI",
+    "2026-12-24T16:39+00:00"
+   ],
+   [
+    "EuroLeague announces record SKAI deal, reportedly worth €230 million",
+    "2026-12-24T16:39+00:00"
+   ],
+   [
+    "Real Madrid announce injury diagnosis for Facundo Campazzo",
+    "2026-12-24T16:39+00:00"
+   ],
+   [
+    "Euroleague confirms Greek TV rights deal: “Testament to the unprecedented momentum”",
+    "2026-12-24T16:39+00:00"
    ]
   ]
  },
@@ -3590,7 +3590,7 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-24T09:22:03+00:00",
+  "checked": "2026-12-24T16:39:16+00:00",
   "rounds": [],
   "season": "E2026"
  }

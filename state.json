@@ -441,18 +441,6 @@
  },
  "news": {
   "seen": [
-   "8a185b819b",
-   "c91f03d294",
-   "1666091019",
-   "ab8f238fe4",
-   "f10f7592ab",
-   "fc44d70263",
-   "ad526d5da2",
-   "9720a04f8d",
-   "76a9e55e75",
-   "2f81c14aff",
-   "dc426c4442",
-   "d5163185ff",
    "1384cd5419",
    "268d5eb3dc",
    "3ccfda9736",
@@ -1040,7 +1028,19 @@
    "a69784a4c7",
    "9bbfac7b40",
    "c8405a3f3c",
-   "33d53bc369"
+   "33d53bc369",
+   "02c454b183",
+   "6753f10676",
+   "e9a3e8ad71",
+   "097b6d381f",
+   "d33eb19581",
+   "d0410c738e",
+   "87ebcb5f90",
+   "827251f338",
+   "d771d456a0",
+   "21e53b66af",
+   "da4aa9bfb1",
+   "da5b08ff1f"
   ],
   "started": [
    "Sportando",
@@ -1048,10 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Banchi sees no immediate need to replace the injured Guduric",
-    "2026-12-13T21:25+00:00"
-   ],
    [
     "Dain Dainja leaves G League, signals EuroLeague arrival at Barcelona",
     "2026-12-14T09:39+00:00"
@@ -1287,6 +1283,10 @@
    [
     "Coach Scariolo presented by Hapoel, owner targetting Hezonja and Diallo",
     "2026-12-25T01:42+00:00"
+   ],
+   [
+    "Real Madrid loses Facundo Campazzo to rib fracture",
+    "2026-12-25T15:41+00:00"
    ]
   ]
  },
@@ -3590,7 +3590,7 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-25T08:07:49+00:00",
+  "checked": "2026-12-25T15:41:04+00:00",
   "rounds": [],
   "season": "E2026"
  }

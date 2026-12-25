@@ -441,7 +441,6 @@
  },
  "news": {
   "seen": [
-   "85cdd547f5",
    "c47c53e239",
    "de219c751d",
    "57b636ad4a",
@@ -1040,7 +1039,8 @@
    "b337724ae6",
    "6da18e211e",
    "05f850a1d3",
-   "5abd7eb254"
+   "5abd7eb254",
+   "7dca694d24"
   ],
   "started": [
    "Sportando",
@@ -1048,10 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Barcelona’s Justin Minaya out for around three weeks with calf injury",
-    "2026-12-13T21:25+00:00"
-   ],
    [
     "Banchi sees no immediate need to replace the injured Guduric",
     "2026-12-13T21:25+00:00"
@@ -1287,6 +1283,10 @@
    [
     "Olympiacos reportedly working to bring Jordan Loyd to Athens",
     "2026-12-24T21:32+00:00"
+   ],
+   [
+    "Coach Scariolo presented by Hapoel, owner targetting Hezonja and Diallo",
+    "2026-12-25T01:42+00:00"
    ]
   ]
  },
@@ -3590,7 +3590,7 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-24T16:39:16+00:00",
+  "checked": "2026-12-25T01:42:09+00:00",
   "rounds": [],
   "season": "E2026"
  }

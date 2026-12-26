@@ -441,9 +441,6 @@
  },
  "news": {
   "seen": [
-   "66ba92098e",
-   "7359f16634",
-   "c2475e209f",
    "ad658e7195",
    "41d2ba646c",
    "4874c37420",
@@ -1040,7 +1037,10 @@
    "5c7ccd063a",
    "5030536442",
    "cab13f6f6e",
-   "808f6e4193"
+   "808f6e4193",
+   "9a1f9cf2cf",
+   "a7d1047658",
+   "6c14cc335f"
   ],
   "started": [
    "Sportando",
@@ -1048,10 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "EuroLeague set for January return to Israel and 24-team expansion, with no decisions on Rome or Napoli",
-    "2026-12-15T07:03+00:00"
-   ],
    [
     "Dominique Wilkins returns to Athens for Panathinaikos’ 1996 title celebration",
     "2026-12-15T07:03+00:00"
@@ -1287,6 +1283,10 @@
    [
     "Marcio Santos suffers left calf injury at Baskonia",
     "2026-12-26T13:49+00:00"
+   ],
+   [
+    "Jordan Loyd arrives in Athens ahead of Olympiacos move",
+    "2026-12-26T22:18+00:00"
    ]
   ]
  },
@@ -3590,7 +3590,7 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-26T13:49:03+00:00",
+  "checked": "2026-12-26T22:18:25+00:00",
   "rounds": [
    20
   ],

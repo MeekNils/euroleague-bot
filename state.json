@@ -441,17 +441,6 @@
  },
  "news": {
   "seen": [
-   "66a5d86171",
-   "1022b7e0a3",
-   "c77858940a",
-   "5fd2ac2457",
-   "51092b2202",
-   "21fd70580c",
-   "05c3c97feb",
-   "e944450287",
-   "6d4e52911e",
-   "2b9142ab08",
-   "ee432969f8",
    "71e94b0350",
    "84d4add922",
    "6149c5bbb4",
@@ -1040,7 +1029,18 @@
    "f583be5ea4",
    "a777f566d9",
    "9ab2c65a94",
-   "320731fa94"
+   "320731fa94",
+   "9bd0b67ffd",
+   "18882875ae",
+   "eb11c48f7c",
+   "bfd106de1e",
+   "273d8498cd",
+   "526c49f1f1",
+   "0e2666d83b",
+   "78bf4c6064",
+   "c49991deac",
+   "3355cdd66f",
+   "3302217f9c"
   ],
   "started": [
    "Sportando",
@@ -1048,10 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Dain Dainja leaves G League, signals EuroLeague arrival at Barcelona",
-    "2026-12-14T09:39+00:00"
-   ],
    [
     "EuroLeague set for January return to Israel and 24-team expansion, with no decisions on Rome or Napoli",
     "2026-12-15T07:03+00:00"
@@ -1287,6 +1283,10 @@
    [
     "Real Madrid loses Facundo Campazzo to rib fracture",
     "2026-12-25T15:41+00:00"
+   ],
+   [
+    "Marcio Santos suffers left calf injury at Baskonia",
+    "2026-12-26T13:49+00:00"
    ]
   ]
  },
@@ -3590,7 +3590,7 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-26T06:47:42+00:00",
+  "checked": "2026-12-26T13:49:03+00:00",
   "rounds": [
    20
   ],

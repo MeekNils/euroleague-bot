@@ -441,24 +441,6 @@
  },
  "news": {
   "seen": [
-   "0a3f8767e1",
-   "c75612fa94",
-   "fd8ec54a4d",
-   "b7473e6274",
-   "5fb9024d67",
-   "dcf8b379a2",
-   "c1ff63278f",
-   "8d1f39630e",
-   "292e76dbbe",
-   "ea669e7649",
-   "051a9a9bae",
-   "4f6d6be8ff",
-   "e806f0b66d",
-   "705d558dc7",
-   "7efdacb3fd",
-   "890ad993a6",
-   "68c11e4da3",
-   "1dc968e9d2",
    "1434817f17",
    "30dceeb4e4",
    "c8a5500b0c",
@@ -1040,7 +1022,25 @@
    "af62833bb8",
    "f4a6704c10",
    "777f881eef",
-   "970ed7b79b"
+   "970ed7b79b",
+   "55de537c09",
+   "7ab5790467",
+   "169f01f1e3",
+   "943a54bb5d",
+   "fb2bb7ff10",
+   "48cdd658d0",
+   "9b854779ad",
+   "cda0a5c0ae",
+   "6fdd939d2c",
+   "4ca4817659",
+   "04d7b69e37",
+   "507958f4bf",
+   "a264939932",
+   "1ee4975f4d",
+   "07bb831491",
+   "57b0bda42a",
+   "74daa3063a",
+   "d05a3db3fa"
   ],
   "started": [
    "Sportando",
@@ -1048,22 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Dominique Wilkins returns to Athens for Panathinaikos’ 1996 title celebration",
-    "2026-12-15T07:03+00:00"
-   ],
-   [
-    "Bayern stun Real Madrid as Campazzo misses at the buzzer",
-    "2026-12-16T02:54+00:00"
-   ],
-   [
-    "Olympiacos finalizing deal for Iraklis wing John Syllas",
-    "2026-12-16T02:54+00:00"
-   ],
-   [
-    "Anadolu Efes vs. Partizan game suspended for half an hour due to technical issues",
-    "2026-12-16T02:54+00:00"
-   ],
    [
     "Barcelona’s Punter out against Baskonia, Sekulic targets possible Friday return",
     "2026-12-16T21:58+00:00"
@@ -1287,6 +1271,22 @@
    [
     "Jordan Loyd arrives in Athens ahead of Olympiacos move",
     "2026-12-26T22:18+00:00"
+   ],
+   [
+    "Jordan Loyd joins Olympiacos on a contract through 2028",
+    "2026-12-27T14:52+00:00"
+   ],
+   [
+    "La Gazzetta dello Sport: “Bolmaro could make a last-minute return for the Virtus derby”",
+    "2026-12-27T14:52+00:00"
+   ],
+   [
+    "Maccabi Tel Aviv, Kamar Baldwin sidelined for 6-8 weeks",
+    "2026-12-27T14:52+00:00"
+   ],
+   [
+    "Zeljko Drcelic on Zvezda’s future, budget, and Butler’s departure: “Jones and Koloko are staying”",
+    "2026-12-27T14:52+00:00"
    ]
   ]
  },
@@ -3590,7 +3590,7 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-27T07:47:50+00:00",
+  "checked": "2026-12-27T14:52:27+00:00",
   "rounds": [
    20
   ],

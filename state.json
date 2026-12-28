@@ -441,14 +441,6 @@
  },
  "news": {
   "seen": [
-   "ed76c0d762",
-   "98485f7916",
-   "1e5dc91db4",
-   "0ec7a367ee",
-   "90b4e9f023",
-   "101fedb409",
-   "fa9259b231",
-   "83cf045424",
    "c40c06d6e2",
    "fb572386ac",
    "da1f5fd999",
@@ -1040,7 +1032,15 @@
    "9a2b93c535",
    "f575d7489c",
    "50b15cef5a",
-   "601a17881b"
+   "601a17881b",
+   "7f90eed706",
+   "00ee93a36a",
+   "27192dc7c2",
+   "06f67929e3",
+   "13f7c68403",
+   "89d43ba807",
+   "a00fef5c86",
+   "fae5718427"
   ],
   "started": [
    "Sportando",
@@ -1048,14 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Barcelona’s Punter out against Baskonia, Sekulic targets possible Friday return",
-    "2026-12-16T21:58+00:00"
-   ],
-   [
-    "Olimpia Milano refuse to slow down: withstand Besiktas comeback for sixth straight EuroLeague win",
-    "2026-12-16T21:58+00:00"
-   ],
    [
     "Real Madrid’s Tim Luwawu-Cabarrot diagnosed with right ankle sprain",
     "2026-12-17T15:16+00:00"
@@ -1287,6 +1279,14 @@
    [
     "Zeljko Drcelic on Zvezda’s future, budget, and Butler’s departure: “Jones and Koloko are staying”",
     "2026-12-27T14:52+00:00"
+   ],
+   [
+    "Besiktas: Birsen suffers ankle ligament injury, Walker set to resume team practice",
+    "2026-12-28T10:28+00:00"
+   ],
+   [
+    "Lonnie Walker IV set to return for Besiktas, but Metecan Birsen is out",
+    "2026-12-28T10:28+00:00"
    ]
   ]
  },
@@ -3590,7 +3590,7 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-27T22:58:42+00:00",
+  "checked": "2026-12-28T10:28:14+00:00",
   "rounds": [
    20
   ],

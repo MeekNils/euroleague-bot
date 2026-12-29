@@ -441,13 +441,6 @@
  },
  "news": {
   "seen": [
-   "579fd413c6",
-   "8852897d45",
-   "7945a1baf9",
-   "6203d9e4ad",
-   "41dc7f0ed3",
-   "21afc95c0b",
-   "80513c35a6",
    "9c85953b1b",
    "9a65c8fc8a",
    "96e4aaf7da",
@@ -1040,7 +1033,14 @@
    "1ed9170c1e",
    "79d2734aed",
    "f82e7ab9d8",
-   "0e3519a84f"
+   "0e3519a84f",
+   "da2917fe4b",
+   "607c9c5cb5",
+   "1a5cfcdf1b",
+   "435f7c8d57",
+   "d55177b02e",
+   "418c90a2f7",
+   "4085ef5d29"
   ],
   "started": [
    "Sportando",
@@ -1048,14 +1048,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "ASVEL loses Dossou-Yovo for a month with calf injury",
-    "2026-12-17T19:48+00:00"
-   ],
-   [
-    "Panathinaikos without Hayes-Davis against Bayern, Francisco questionable",
-    "2026-12-17T23:09+00:00"
-   ],
    [
     "Dubai downs ASVEL as Petrusev powers road recovery",
     "2026-12-17T23:09+00:00"
@@ -1287,6 +1279,14 @@
    [
     "Zalgiris’in Yeni Koçundan Transfer Açıklaması: “Transfer Yapmak İstiyoruz”",
     "2026-12-28T21:03+00:00"
+   ],
+   [
+    "Tyler Dorsey reportedly close to PAOK on three- or four-year deal",
+    "2026-12-29T11:40+00:00"
+   ],
+   [
+    "Partizan, Parker, Yannay hit hard by Euroleague disciplinary sanctions",
+    "2026-12-29T11:40+00:00"
    ]
   ]
  },
@@ -3405,7 +3405,7 @@
   },
   "injury-report-round-20-el2627": {
    "done": false,
-   "published": "2026-12-28T14:30:00.000Z",
+   "published": "2026-12-29T09:41:00.000Z",
    "round": 20,
    "teams": {
     "ASVEL": {
@@ -3507,12 +3507,12 @@
      "n": [
       "0870c43537",
       "f4e3a20079",
-      "875802ab2e",
+      "b54daaffd5",
       "257303f0bd",
       "6c4321fe5d",
       "caceb9631a"
      ],
-     "s": "07ef59c1e3"
+     "s": "9cd54e8c64"
     },
     "Maccabi": {
      "n": [
@@ -3640,7 +3640,7 @@
   "E2026_19"
  ],
  "schedule": {
-  "checked": "2026-12-29T03:36:22+00:00",
+  "checked": "2026-12-29T11:40:10+00:00",
   "rounds": [
    20
   ],

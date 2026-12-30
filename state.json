@@ -434,12 +434,6 @@
  },
  "news": {
   "seen": [
-   "c5e6807b3d",
-   "35dae43ca7",
-   "06d498a728",
-   "45317e2f39",
-   "d95e929bc4",
-   "90aebdabf3",
    "3b79aa6368",
    "e0e238c80f",
    "5f324c1718",
@@ -1033,7 +1027,13 @@
    "ad2ff28e7c",
    "20b1b45402",
    "f5fff9de43",
-   "7fb0abcabe"
+   "7fb0abcabe",
+   "535794189d",
+   "30f89389d3",
+   "0c0f2e44de",
+   "df801ff2bf",
+   "2a4a0f5d0a",
+   "0703d41d8e"
   ],
   "started": [
    "Sportando",
@@ -1041,10 +1041,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Official: Dimitris Itoudis leaves Hapoel Tel Aviv",
-    "2026-12-18T08:29+00:00"
-   ],
    [
     "Pedro Martínez on Valencia departure: “Those who want to understand can understand”",
     "2026-12-18T08:29+00:00"
@@ -1280,6 +1276,10 @@
    [
     "Marcelinho joins 'EuroLeague & Friends Made in Spain'",
     "2026-12-30T15:19+00:00"
+   ],
+   [
+    "Hapoel Tel Aviv, Yannay discusses Satoransky’s departure and backs Scariolo",
+    "2026-12-30T21:28+00:00"
    ]
   ]
  },
@@ -3397,7 +3397,7 @@
    }
   },
   "injury-report-round-20-el2627": {
-   "done": false,
+   "done": true,
    "published": "2026-12-30T12:37:00.000Z",
    "round": 20,
    "teams": {
@@ -3634,7 +3634,7 @@
   "E2026_20"
  ],
  "schedule": {
-  "checked": "2026-12-30T15:19:21+00:00",
+  "checked": "2026-12-30T21:28:50+00:00",
   "rounds": [
    20
   ],

@@ -434,20 +434,6 @@
  },
  "news": {
   "seen": [
-   "469b7f58d6",
-   "af30164d17",
-   "60f7465e12",
-   "98ab15c075",
-   "a4d6888828",
-   "39fbe92aa0",
-   "888d2d887e",
-   "505d1f99a2",
-   "87f70e2f7d",
-   "15ef455189",
-   "819ad38ff7",
-   "99d8133ae9",
-   "5123058bc5",
-   "587c93b3f0",
    "c5e6807b3d",
    "35dae43ca7",
    "06d498a728",
@@ -1033,7 +1019,21 @@
    "d5a0e8e4b9",
    "402679eb6b",
    "40c1019c8c",
-   "d1d8824f83"
+   "d1d8824f83",
+   "50e312b24d",
+   "eb1cfaadc3",
+   "d3ab8f8792",
+   "e1a3f1348a",
+   "354d034b97",
+   "57127d9d38",
+   "e1d3b0e724",
+   "8b10f19699",
+   "cc8075e20e",
+   "c2da540029",
+   "ad2ff28e7c",
+   "20b1b45402",
+   "f5fff9de43",
+   "7fb0abcabe"
   ],
   "started": [
    "Sportando",
@@ -1041,10 +1041,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Dubai downs ASVEL as Petrusev powers road recovery",
-    "2026-12-17T23:09+00:00"
-   ],
    [
     "Official: Dimitris Itoudis leaves Hapoel Tel Aviv",
     "2026-12-18T08:29+00:00"
@@ -1280,6 +1276,10 @@
    [
     "Partizan, Parker, Yannay hit hard by Euroleague disciplinary sanctions",
     "2026-12-29T11:40+00:00"
+   ],
+   [
+    "Marcelinho joins 'EuroLeague & Friends Made in Spain'",
+    "2026-12-30T15:19+00:00"
    ]
   ]
  },
@@ -3398,7 +3398,7 @@
   },
   "injury-report-round-20-el2627": {
    "done": false,
-   "published": "2026-12-29T15:30:00.000Z",
+   "published": "2026-12-30T12:37:00.000Z",
    "round": 20,
    "teams": {
     "ASVEL": {
@@ -3437,10 +3437,10 @@
      "n": [
       "baff158617",
       "876e570ad0",
-      "2d1cc875a1",
+      "601c5f71bc",
       "0ba71610ec"
      ],
-     "s": "401d37ece1"
+     "s": "d0567caa45"
     },
     "Besiktas": {
      "n": [
@@ -3483,9 +3483,9 @@
       "1895d2f836",
       "ec804111c1",
       "111ab349a4",
-      "b248758c8d"
+      "e056ca2593"
      ],
-     "s": "5ab51e40ec"
+     "s": "5ff6923b96"
     },
     "Fenerbahce": {
      "n": [
@@ -3532,10 +3532,10 @@
     "Olympiacos": {
      "n": [
       "f5dff3d721",
-      "6032a0265a",
+      "8277fc222c",
       "ddb04b3605",
-      "04b38e0004",
-      "23cccfe5e6",
+      "c13f0c814f",
+      "5f7c94956e",
       "46bd42ee48",
       "27c7dcaa5e"
      ],
@@ -3634,7 +3634,7 @@
   "E2026_20"
  ],
  "schedule": {
-  "checked": "2026-12-30T07:17:28+00:00",
+  "checked": "2026-12-30T15:19:21+00:00",
   "rounds": [
    20
   ],

@@ -434,22 +434,6 @@
  },
  "news": {
   "seen": [
-   "96fb0b4ac4",
-   "79dc8d8864",
-   "da67e41bd0",
-   "c3b05f2d2e",
-   "b3bd3d3223",
-   "9567466908",
-   "fc9f06cb1a",
-   "df7afe2905",
-   "fd2a95db10",
-   "c11ffd2085",
-   "5e9de60f71",
-   "34c0229a66",
-   "ef6a64daa1",
-   "94144a8ac6",
-   "ed29b69814",
-   "968e6e1019",
    "f911c188f3",
    "0d60cbbe26",
    "5adb53efb4",
@@ -1033,7 +1017,23 @@
    "bb7039cf9a",
    "f5508768ff",
    "5d6c977e7f",
-   "98cc9668fe"
+   "98cc9668fe",
+   "f4952849c8",
+   "5c256cd17b",
+   "0ee23a1d2b",
+   "172cb0d9a5",
+   "b5fd9a2b70",
+   "2b52b8dd37",
+   "59ab449fa7",
+   "9f7ff20051",
+   "c39663ecd7",
+   "ca81d0d043",
+   "268eacab49",
+   "ba92d4dee5",
+   "f6a8797d65",
+   "722d822495",
+   "aa3acd3fca",
+   "677415efdc"
   ],
   "started": [
    "Sportando",
@@ -1041,18 +1041,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Fenerbahce’s Omer Onan reveals midseason strategy: “Transfers never end”",
-    "2026-12-18T08:29+00:00"
-   ],
-   [
-    "Monte Morris signs with Iowa Wolves after Olympiacos stint",
-    "2026-12-18T15:15+00:00"
-   ],
-   [
-    "Barcelona’s Kevin Punter could return against Virtus Bologna",
-    "2026-12-18T15:15+00:00"
-   ],
    [
     "Hapoel moves closer to Jared Butler deal, Yannay targets Monday completion",
     "2026-12-18T15:15+00:00"
@@ -1280,6 +1268,18 @@
    [
     "Olimpia Milano cruise past Virtus Bologna to extend record winning streak to nine games",
     "2026-12-31T01:52+00:00"
+   ],
+   [
+    "Paolo Galbiati reportedly Barcelona’s first choice to replace Sekulic",
+    "2026-12-31T16:47+00:00"
+   ],
+   [
+    "Omer Yurtseven joins PAOK on multi-year deal",
+    "2026-12-31T16:47+00:00"
+   ],
+   [
+    "Nenad Krstic joins 'Euroleague & Friends: Made in Serbia'",
+    "2026-12-31T16:47+00:00"
    ]
   ]
  },
@@ -3634,7 +3634,7 @@
   "E2026_20"
  ],
  "schedule": {
-  "checked": "2026-12-31T08:43:55+00:00",
+  "checked": "2026-12-31T16:47:53+00:00",
   "rounds": [],
   "season": "E2026"
  }

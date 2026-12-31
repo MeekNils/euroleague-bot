@@ -434,8 +434,6 @@
  },
  "news": {
   "seen": [
-   "f911c188f3",
-   "0d60cbbe26",
    "5adb53efb4",
    "7da43ee495",
    "a4e7b4bb8f",
@@ -1033,7 +1031,9 @@
    "f6a8797d65",
    "722d822495",
    "aa3acd3fca",
-   "677415efdc"
+   "677415efdc",
+   "724a79b61c",
+   "c9727d6fec"
   ],
   "started": [
    "Sportando",
@@ -1041,10 +1041,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Hapoel moves closer to Jared Butler deal, Yannay targets Monday completion",
-    "2026-12-18T15:15+00:00"
-   ],
    [
     "Baskonia’s Zacharie Perrin diagnosed with left hamstring injury",
     "2026-12-18T15:15+00:00"
@@ -1280,6 +1276,10 @@
    [
     "Nenad Krstic joins 'Euroleague & Friends: Made in Serbia'",
     "2026-12-31T16:47+00:00"
+   ],
+   [
+    "Patrick Baldwin Jr. makes midseason move from Zvezda to ASVEL",
+    "2026-12-31T22:19+00:00"
    ]
   ]
  },

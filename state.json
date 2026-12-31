@@ -434,14 +434,6 @@
  },
  "news": {
   "seen": [
-   "3b79aa6368",
-   "e0e238c80f",
-   "5f324c1718",
-   "24a81e5922",
-   "f0ed357cb0",
-   "336d82dfef",
-   "c8dcb3a80d",
-   "09b3e85abe",
    "8e1c1449de",
    "d505ee618d",
    "96fb0b4ac4",
@@ -1033,7 +1025,15 @@
    "0c0f2e44de",
    "df801ff2bf",
    "2a4a0f5d0a",
-   "0703d41d8e"
+   "0703d41d8e",
+   "2f3e7a47de",
+   "af77d43816",
+   "90aebdabf3",
+   "cbfd7a7b02",
+   "aed12d3d12",
+   "55ceaf1d3f",
+   "bb7039cf9a",
+   "f5508768ff"
   ],
   "started": [
    "Sportando",
@@ -1041,10 +1041,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Pedro Martínez on Valencia departure: “Those who want to understand can understand”",
-    "2026-12-18T08:29+00:00"
-   ],
    [
     "Fenerbahce’s Omer Onan reveals midseason strategy: “Transfers never end”",
     "2026-12-18T08:29+00:00"
@@ -1280,6 +1276,10 @@
    [
     "Hapoel Tel Aviv, Yannay discusses Satoransky’s departure and backs Scariolo",
     "2026-12-30T21:28+00:00"
+   ],
+   [
+    "Olimpia Milano cruise past Virtus Bologna to extend record winning streak to nine games",
+    "2026-12-31T01:52+00:00"
    ]
   ]
  },

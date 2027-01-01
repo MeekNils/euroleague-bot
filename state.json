@@ -434,18 +434,6 @@
  },
  "news": {
   "seen": [
-   "37e4910170",
-   "9cdd088a9c",
-   "864881a4d4",
-   "f9bf09aa42",
-   "b546d2efeb",
-   "073450842a",
-   "98255f5e12",
-   "030713fef9",
-   "e486c2f511",
-   "44d6fea014",
-   "a5f767f779",
-   "c51f3b6ad6",
    "5e3c72aedf",
    "32bcc9d7b7",
    "efa8280cd0",
@@ -1033,7 +1021,19 @@
    "6956260bc7",
    "9e6e9a0d30",
    "89219a696e",
-   "1729cd91bc"
+   "1729cd91bc",
+   "80c7db6a79",
+   "f397a61189",
+   "338bcf815b",
+   "415742ab8c",
+   "833e2e01b0",
+   "c7a64cc844",
+   "befa8927cf",
+   "48877f63ac",
+   "4d6e84f491",
+   "922e27778d",
+   "f0f781f017",
+   "62006ac061"
   ],
   "started": [
    "Sportando",
@@ -1041,18 +1041,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Baskonia loses in-form Zach Perrin to hamstring injury",
-    "2026-12-18T19:51+00:00"
-   ],
-   [
-    "Olimpia hold off Efes comeback to claim seventh straight EuroLeague win",
-    "2026-12-18T23:11+00:00"
-   ],
-   [
-    "Tyler Dorsey suspended again indefinitely and summoned to disciplinary proceedings",
-    "2026-12-18T23:11+00:00"
-   ],
    [
     "Sasha Vezenkov joins 4,000-point club as Olympiacos tames Partizan",
     "2026-12-18T23:11+00:00"
@@ -1280,6 +1268,18 @@
    [
     "SPORT reports Barcelona-Galbiati agreement through 2029; Mundo Deportivo yet to confirm",
     "2027-01-01T10:53+00:00"
+   ],
+   [
+    "Barcelona part ways with Aleksander Sekulic, Paolo Galbiati set to take over",
+    "2027-01-01T18:39+00:00"
+   ],
+   [
+    "Patrick Baldwin Jr. joins ASVEL",
+    "2027-01-01T18:39+00:00"
+   ],
+   [
+    "Real Madrid reportedly reach agreement with Johnny Davis",
+    "2027-01-01T18:39+00:00"
    ]
   ]
  },
@@ -3634,7 +3634,7 @@
   "E2026_20"
  ],
  "schedule": {
-  "checked": "2027-01-01T10:53:08+00:00",
+  "checked": "2027-01-01T18:39:20+00:00",
   "rounds": [],
   "season": "E2026"
  }

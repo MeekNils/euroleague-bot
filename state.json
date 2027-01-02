@@ -434,18 +434,6 @@
  },
  "news": {
   "seen": [
-   "9f3d3f545a",
-   "9e6b2b4491",
-   "791aba2bc4",
-   "f95bb768c4",
-   "04eadc0d56",
-   "c5964f103e",
-   "299f52e172",
-   "bb70d25800",
-   "361b371519",
-   "c627015af0",
-   "49b8524936",
-   "acf00cfbb4",
    "9cfcc4d0a1",
    "b6a55ed757",
    "f8da9fbf1d",
@@ -1033,7 +1021,19 @@
    "a3a8aecf69",
    "98953d5696",
    "aba2f26292",
-   "343a8d6c13"
+   "343a8d6c13",
+   "346c389a17",
+   "9038bdbe5f",
+   "ba9a1374e9",
+   "4971d96a51",
+   "e251cf4ae4",
+   "14f2ca9c0f",
+   "ff39013bde",
+   "c33c86e4aa",
+   "c686fa73af",
+   "dc96ed6787",
+   "b0065639cc",
+   "a2292b3800"
   ],
   "started": [
    "Sportando",
@@ -1041,26 +1041,6 @@
    "EuroLeague"
   ],
   "titles": [
-   [
-    "Sasha Vezenkov joins 4,000-point club as Olympiacos tames Partizan",
-    "2026-12-18T23:11+00:00"
-   ],
-   [
-    "Dorsey suspended indefinitely by Olympiacos after clash with fans",
-    "2026-12-19T13:40+00:00"
-   ],
-   [
-    "T.J. Warren leaves Paris Basketball for personal reasons",
-    "2026-12-19T13:40+00:00"
-   ],
-   [
-    "Jasikevicius puts family above wins, fully supports Baldwin’s paternity leave",
-    "2026-12-19T13:40+00:00"
-   ],
-   [
-    "Besiktas reach agreement with Reggie Perry as big man leaves Bosna Sarajevo",
-    "2026-12-19T21:07+00:00"
-   ],
    [
     "Official: Sergio Scariolo appointed Hapoel Tel Aviv head coach through 2030",
     "2026-12-20T08:40+00:00"
@@ -1280,6 +1260,26 @@
    [
     "Real Madrid reportedly reach agreement with Johnny Davis",
     "2027-01-01T18:39+00:00"
+   ],
+   [
+    "Ettore Messina: “I miss being on the court, but I don’t want to travel on nostalgia alone”",
+    "2027-01-02T13:55+00:00"
+   ],
+   [
+    "Hapoel Tel Aviv move foreign players to hotel following attack on Iran",
+    "2027-01-02T13:55+00:00"
+   ],
+   [
+    "EuroLeague return to Israel in doubt as Middle East escalation changes plans",
+    "2027-01-02T13:55+00:00"
+   ],
+   [
+    "EuroLeague’s planned return to Israel in doubt amid renewed conflict",
+    "2027-01-02T13:55+00:00"
+   ],
+   [
+    "Xevi Pujol explains Sekulic’s departure and defends Barça’s squad: “I have no regrets”",
+    "2027-01-02T13:55+00:00"
    ]
   ]
  },
@@ -3634,7 +3634,7 @@
   "E2026_20"
  ],
  "schedule": {
-  "checked": "2027-01-02T06:15:00+00:00",
+  "checked": "2027-01-02T13:55:00+00:00",
   "rounds": [],
   "season": "E2026"
  }
